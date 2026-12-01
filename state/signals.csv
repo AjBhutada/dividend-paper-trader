@@ -1,1 +1,3 @@
-
+symbol,ex_date,last_cum_day,dividend,buy_day,status,reason,dividend_pct,mcap_cr,range
+PATANJALI,2026-12-11,2026-12-10,1.25,2026-11-27,skip,"market cap Rs 46,836 cr, outside 500-8,000 cr; dividend 0.291% is below 0.5%",0.29,46836,"above 8,000 cr"
+STEELCITY,2026-12-09,2026-12-08,1.0,2026-11-30,skip,"market cap Rs 125 cr, outside 500-8,000 cr; too little trading",1.21,125,below 500 cr
