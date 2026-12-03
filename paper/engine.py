@@ -8,7 +8,7 @@ Runs once per trading day after the close. For day D it:
 Rules are the ones chosen in the 5-year backtest (see RULES below). Data: NSE public files/APIs and Upstox public candles.
 Usage: python paper/engine.py [--date YYYY-MM-DD] [--state DIR]
 """
-import argparse, gzip, http.cookiejar, io, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, gzip, http.cookiejar, io, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import numpy as np
@@ -42,11 +42,20 @@ def alert(sd, text):
 _op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 _op.addheaders = [("User-Agent", UA), ("Accept", "application/json,text/csv,*/*"), ("Accept-Language", "en-US,en;q=0.9"), ("Referer", "https://www.nseindia.com/")]
 _warm = False
+# Since 3 Dec 2026 NSE's website (moved from nseindia.com to nseindia.in) answers "403 Access Denied" to automated downloads.
+# Its file archive (nsearchives.nseindia.com: daily prices, the PR bundle) still works. When the website refuses, the bot uses
+# the lists it saved before plus the archive (see holidays, corp_actions, announcements) and nse_report() tells the owner.
+NSE_BLOCKED = False      # the website refused once in this run: don't ask again (each refusal would otherwise cost ~30 s of retries)
+NSE_OK = False           # a website download worked in this run
+NSE_FALLBACK = []        # what was used instead, for the owner's note
 
 
 def fetch(url, tries=4, binary=True):
-    global _warm
-    if "www.nseindia.com/api" in url and not _warm:
+    global _warm, NSE_BLOCKED, NSE_OK
+    site = "www.nseindia." in url
+    if site and NSE_BLOCKED:
+        raise RuntimeError(f"NSE's website refuses automated downloads: {url}")
+    if site and "/api/" in url and not _warm:
         try:
             _op.open("https://www.nseindia.com/", timeout=30).read()
         except Exception:
@@ -55,10 +64,14 @@ def fetch(url, tries=4, binary=True):
     for k in range(tries):
         try:
             b = _op.open(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60).read()
+            NSE_OK = NSE_OK or site
             return b if binary else b.decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
+            if e.code == 403 and site:
+                NSE_BLOCKED = True
+                raise RuntimeError(f"NSE's website refused the download (403 Access Denied): {url}")
             time.sleep(2 + 3 * k)
         except Exception:
             time.sleep(2 + 3 * k)
@@ -79,9 +92,27 @@ def cached(name, maker, max_age_h=None):
 
 
 def holidays():
-    b = cached("holidays.json", lambda: fetch("https://www.nseindia.com/api/holiday-master?type=trading"), max_age_h=24 * 7)
-    js = json.loads(b)
-    return {datetime.strptime(h["tradingDate"], "%d-%b-%Y").date() for h in js.get("CM", [])}
+    try:
+        b = cached("holidays.json", lambda: fetch("https://www.nseindia.com/api/holiday-master?type=trading"), max_age_h=24 * 7)
+    except RuntimeError:
+        b = None
+    failed, days = b is None, set()
+    if failed and (CACHE / "holidays.json").exists():
+        b = (CACHE / "holidays.json").read_bytes()           # NSE's list as saved before (older years, and this year)
+    if b is not None:
+        days = {datetime.strptime(h["tradingDate"], "%d-%b-%Y").date() for h in json.loads(b).get("CM", [])}
+    if failed:                                                # plus Upstox's public holiday list, which is current
+        try:
+            u = json.loads(cached("holidays_upstox.json", lambda: fetch("https://api.upstox.com/v2/market/holidays"), max_age_h=24))
+            days |= {date.fromisoformat(h["date"]) for h in u.get("data", [])
+                     if h.get("holiday_type") == "TRADING_HOLIDAY" and "NSE" in (h.get("closed_exchanges") or [])}
+            NSE_FALLBACK.append("Upstox's holiday list")
+        except Exception as ex:
+            log(f"Upstox holiday list not available either ({ex}); using NSE's saved list")
+            NSE_FALLBACK.append("NSE's saved holiday list")
+    if not days:
+        raise RuntimeError("no trading-holiday list available (NSE refused and nothing was saved)")
+    return days
 
 
 HOL = None
@@ -172,7 +203,10 @@ def corp_actions(d):
     def make():
         f, t = d - timedelta(days=130), d + timedelta(days=45)
         return fetch(f"https://www.nseindia.com/api/corporates-corporateActions?index=equities&from_date={f:%d-%m-%Y}&to_date={t:%d-%m-%Y}")
-    ca = pd.DataFrame(json.loads(cached(f"ca/{d.isoformat()}.json", make, max_age_h=None if d < REAL_TODAY else FRESH_H)))   # today: refresh, new dividends appear all day
+    try:
+        ca = pd.DataFrame(json.loads(cached(f"ca/{d.isoformat()}.json", make, max_age_h=None if d < REAL_TODAY else FRESH_H)))   # today: refresh, new dividends appear all day
+    except RuntimeError:
+        ca = corp_actions_fallback(d)
     if not len(ca):
         return ca
     ca["ex"] = pd.to_datetime(ca.exDate, format="%d-%b-%Y", errors="coerce").dt.date
@@ -189,6 +223,56 @@ def corp_actions(d):
     return ca
 
 
+def archive_record_dates(x):
+    """Record dates and ex-dates from NSE's daily archive bundle PRddmmyy.zip (file bcddmmyyyy.csv), in the website list's format.
+    The archive still downloads when the website refuses; it lists record dates only about a week ahead."""
+    b = cached(f"pr/{x.isoformat()}.zip", lambda: fetch(f"https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR{x:%d%m%y}.zip"))
+    if b is None:
+        return []
+    z = zipfile.ZipFile(io.BytesIO(b))
+    name = next((n for n in z.namelist() if n.lower().startswith("bc") and n.lower().endswith(".csv")), None)
+    if not name:
+        return []
+    bc = pd.read_csv(io.BytesIO(z.read(name)), dtype=str).fillna("")
+    bc.columns = [c.strip() for c in bc.columns]
+    bc = bc[bc.SERIES.str.strip().isin(["EQ", "BE", "BZ"])].drop_duplicates(["SYMBOL", "EX_DT", "PURPOSE"])   # one row per stock, not per series
+    out = []
+    for r in bc.itertuples():
+        ex = pd.to_datetime(r.EX_DT.strip(), errors="coerce")
+        if pd.isna(ex):
+            continue
+        subject = re.sub(r"\bDIV\b", "Dividend", r.PURPOSE.strip(), flags=re.I)          # "INT DIV - RS 1.25 PER SH" -> "INT Dividend - Rs 1.25 PER SH"
+        subject = re.sub(r"\bR[SE]\.?(?=\s*\d)", "Rs", subject, flags=re.I)
+        out.append(dict(symbol=r.SYMBOL.strip(), series=r.SERIES.strip(), subject=subject, exDate=ex.strftime("%d-%b-%Y"),
+                        recDate=r.RECORD_DT.strip(), comp=r.SECURITY.strip(), source=f"NSE archive {x.isoformat()}"))
+    return out
+
+
+def corp_actions_fallback(d):
+    """NSE's website refused: the newest corporate-action list saved before d, plus record dates from the archive bundles of the
+    last 5 trading days that are not in it. A dividend announced after the saved list therefore shows up only about a week
+    before its ex-date (later than the website would show it)."""
+    files = sorted(p for p in (CACHE / "ca").glob("*.json") if p.stem <= d.isoformat())
+    rows = json.loads(files[-1].read_bytes()) if files else []
+    known = {(r.get("symbol"), r.get("exDate")) for r in rows}
+    added, x = 0, d
+    for k in range(5):
+        if is_trading(x):
+            try:
+                for r in archive_record_dates(x):
+                    if (r["symbol"], r["exDate"]) not in known:
+                        rows.append(r); known.add((r["symbol"], r["exDate"])); added += 1
+            except Exception as ex:
+                log(f"NSE archive bundle for {x} not readable ({type(ex).__name__}: {ex})")
+        x -= timedelta(days=1)
+        while not is_trading(x):
+            x -= timedelta(days=1)
+    saved = files[-1].stem if files else "none"
+    NSE_FALLBACK.append(f"the dividend list saved on {saved} plus {added} record dates from NSE's archive")
+    log(f"corporate actions: NSE's website refused; using the list saved on {saved} + {added} record dates from NSE's archive")
+    return pd.DataFrame(rows)
+
+
 def announcements(d, symbols):
     """Earliest dividend / record-date news per symbol in the last 75 days (time as IST datetime)."""
     rows, start = [], d - timedelta(days=75)
@@ -198,7 +282,13 @@ def announcements(d, symbols):
         b = a + timedelta(days=6) if old else min(d, a + timedelta(days=6))
         name = f"ann/{a.isoformat()}_{b.isoformat()}.json"
         maker = lambda a=a, b=b: fetch(f"https://www.nseindia.com/api/corporate-announcements?index=equities&from_date={a:%d-%m-%Y}&to_date={b:%d-%m-%Y}")
-        raw = cached(name, maker, max_age_h=None if (old or b < d - timedelta(days=2)) else FRESH_H)
+        try:
+            raw = cached(name, maker, max_age_h=None if (old or b < d - timedelta(days=2)) else FRESH_H)
+        except RuntimeError:                         # NSE's website refused: the newest saved copy of this week, if any
+            saved = sorted((CACHE / "ann").glob(f"{a.isoformat()}_*.json"))
+            raw = saved[-1].read_bytes() if saved else b"[]"
+            if not NSE_FALLBACK or "saved announcements" not in NSE_FALLBACK[-1]:
+                NSE_FALLBACK.append("saved announcements (news after the last saved copy is missing)")
         for x in json.loads(raw or b"[]"):
             if x.get("symbol") not in symbols:
                 continue
@@ -705,6 +795,28 @@ def refresh_signals(today, sd):
         f"{sum(r['status'] not in ('skip', 'blocked') for r in rows)} passing the rules")
 
 
+def nse_report(sd):
+    """Tell the owner (GitHub issue = email) when NSE's website refused and saved lists were used: the first time, then at most
+    once a week while it lasts, and once when downloads work again. Kept in state/nse_status.json."""
+    if sd is None:
+        return
+    f = Path(sd) / "nse_status.json"
+    st = json.loads(f.read_text()) if f.exists() else {}
+    now = datetime.now(IST).date()
+    if NSE_FALLBACK:
+        st.setdefault("blocked_since", now.isoformat())
+        if not st.get("last_alert") or (now - date.fromisoformat(st["last_alert"])).days >= 7:
+            alert(sd, f"NSE's website (moved to nseindia.in) has refused automated downloads since {st['blocked_since']}, so the bot is using "
+                      + "; ".join(dict.fromkeys(NSE_FALLBACK)) + ". Prices, sales and stop-losses are not affected. A dividend announced "
+                      "after the saved list is found only about a week before its ex-date, so some buys can be late or missed. "
+                      "Next reminder in 7 days if it continues.")
+            st["last_alert"] = now.isoformat()
+        f.write_text(json.dumps(st, indent=1))
+    elif NSE_OK and st:
+        alert(sd, f"NSE's website downloads work again (they had failed since {st.get('blocked_since')}); dividend lists are fresh again.")
+        f.unlink()
+
+
 def index_close(d):
     b = cached(f"index/{d.isoformat()}.csv", lambda: fetch(f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{d:%d%m%Y}.csv"))
     if b is None:
@@ -760,6 +872,8 @@ if __name__ == "__main__":
         if out is not None and is_trading(d) and tdays(d, 1).isocalendar()[1] != d.isocalendar()[1]:
             weekly = True                    # a processed day that ends its week: send that week's report (once)
         LOG.clear() if d != today else None
+    if not a.start:
+        nse_report(sd)
     if HOL is not None and not a.no_report:
         sys.path.insert(0, str(Path(__file__).parent))
         from report import build

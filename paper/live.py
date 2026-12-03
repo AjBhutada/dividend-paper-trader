@@ -179,6 +179,7 @@ def build_plan(today, meta, pos):
         E.log(f"PLAN {p['symbol']}: {what}")
     rows = [r for r in rows if r["status"] != "skip" or r.get("reason") not in ("", None)]
     E.log(f"PLAN {today}: {len(plan['buys'])} to buy, {len(pos)} open position(s), {len(rows)} dividends checked")
+    E.nse_report(E.STATE_DIR)                  # NSE's website refused? tell the owner (at most once a week)
     return plan
 
 
