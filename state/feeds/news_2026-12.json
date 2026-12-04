@@ -218,5 +218,33 @@
 "rd": null,
 "amt": null,
 "key": "04-Dec-2026 14:44:41|Tata Steel Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/NIDHIFADNAVIS_04122026144358_BSENSE.pdf"
+},
+{
+"symbol": "AYMSYNTEX",
+"company": "AYM Syntex Limited",
+"t": "04-Dec-2026 16:13:34",
+"desc": "Record Date",
+"text": "Record Date fixed for Friday, December 18, 2026 pertaining to the Scheme of Amalgamation of Mandawewala Enterprises Limited (''Transferor Company'') with AYM Syntex Limited (''Transferee Company'') and their respective shareholders.",
+"file": "https://nsearchives.nseindia.com/corporate/AYMSYNTEX_04122026161229_SEIntimationReg4204122026.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 16:13:34|AYM Syntex Limited|Record Date|https://nsearchives.nseindia.com/corporate/AYMSYNTEX_04122026161229_SEIntimationReg4204122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "AYMSYNTEX",
+"company": "AYM Syntex Limited",
+"t": "04-Dec-2026 16:11:08",
+"desc": "Updates",
+"text": "AYM Syntex Limited has informed the Exchange regarding 'Record Date fixed for Friday, December 18, 2026 pertaining to the Scheme of Amalgamation of Mandawewala Enterprises Limited (''Transferor Company'') with AYM Syntex Limited (''Transferee Company'') and their respective shareholders.",
+"file": "https://nsearchives.nseindia.com/corporate/AYMSYNTEX_04122026160505_SEIntimationReg4204122026.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 16:11:08|AYM Syntex Limited|Updates|https://nsearchives.nseindia.com/corporate/AYMSYNTEX_04122026160505_SEIntimationReg4204122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
