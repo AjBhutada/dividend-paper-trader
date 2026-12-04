@@ -2,7 +2,7 @@
 
 **Dashboard: https://ajbhutada.github.io/dividend-paper-trader/**
 
-_Updated after the close on 04 Dec 2026. Paper money only: no real orders are placed._
+_Updated after the close on 05 Dec 2026. Paper money only: no real orders are placed._
 
 | | |
 |---|---|
