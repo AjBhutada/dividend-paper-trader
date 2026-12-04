@@ -246,5 +246,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "SUNDARMFIN",
+"company": "Sundaram Finance Limited",
+"t": "04-Dec-2026 16:46:25",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.com/content/debt/WDM/SUNDARMFIN_04122026164613_NSE-Record_Date-Jan_27_Payts_DC.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 16:46:25|Sundaram Finance Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/SUNDARMFIN_04122026164613_NSE-Record_Date-Jan_27_Payts_DC.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "SUNDARMFIN",
+"company": "Sundaram Finance Limited",
+"t": "04-Dec-2026 16:46:24",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.com/content/debt/WDM/SUNDARMFIN_04122026164613_NSE-Record_Date-Jan_27_Payts_DC.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 16:46:24|Sundaram Finance Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/SUNDARMFIN_04122026164613_NSE-Record_Date-Jan_27_Payts_DC.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "SUNDARMFIN",
+"company": "Sundaram Finance Limited",
+"t": "04-Dec-2026 16:46:23",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.com/content/debt/WDM/SUNDARMFIN_04122026164613_NSE-Record_Date-Jan_27_Payts_DC.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 16:46:23|Sundaram Finance Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/SUNDARMFIN_04122026164613_NSE-Record_Date-Jan_27_Payts_DC.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
