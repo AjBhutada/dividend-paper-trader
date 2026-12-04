@@ -700,5 +700,33 @@
 "pdf_rd": null,
 "pdf_amt": 8.6,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Aseem Infrastructure Finance Limited",
+"t": "04-Dec-2026 18:24:37",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.com/content/debt/WDM/ASSEM_04122026182410_Record_date_-_Regulation_60.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 18:24:37|Aseem Infrastructure Finance Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/ASSEM_04122026182410_Record_date_-_Regulation_60.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "MUTHOOTFIN",
+"company": "Muthoot Finance Limited",
+"t": "04-Dec-2026 18:02:25",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.com/content/debt/WDM/MUTHOOTFIN_04122026180156_SEC_MFL_NSE_2026_6818.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 18:02:25|Muthoot Finance Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/MUTHOOTFIN_04122026180156_SEC_MFL_NSE_2026_6818.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
