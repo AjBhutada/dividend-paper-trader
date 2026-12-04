@@ -196,5 +196,27 @@
 "rd": null,
 "amt": null,
 "key": "04-Dec-2026 14:09:28|Hsbc Investdirect Financial Services (I) Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/HIFSIL_04122026140818_RecordDateIntimationCP_09122026.pdf"
+},
+{
+"symbol": "DPSCLTD",
+"company": "DPSC Limited",
+"t": "04-Dec-2026 14:50:18",
+"desc": "Corporate Insolvency Resolution Process",
+"text": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process- Notice of the 106th Annual General Meeting of the Company and intimation of Record Date",
+"file": "https://nsearchives.nseindia.com/corporate/DPSCLTD_04122026144955_IntimationUnderReg30and34ofSEBI_LODR_04122026.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 14:50:18|DPSC Limited|Corporate Insolvency Resolution Process|https://nsearchives.nseindia.com/corporate/DPSCLTD_04122026144955_IntimationUnderReg30and34ofSEBI_LODR_04122026.pdf"
+},
+{
+"symbol": "TATASTEEL",
+"company": "Tata Steel Limited",
+"t": "04-Dec-2026 14:44:41",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.com/content/debt/WDM/NIDHIFADNAVIS_04122026144358_BSENSE.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 14:44:41|Tata Steel Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/NIDHIFADNAVIS_04122026144358_BSENSE.pdf"
 }
 ]
