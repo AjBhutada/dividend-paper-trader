@@ -185,5 +185,16 @@
 "rd": null,
 "amt": null,
 "key": "04-Dec-2026 11:52:23|L&T Finance Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/ltfinance_04122026115040_LTF_RecordDate_20261204_NSE.pdf"
+},
+{
+"symbol": null,
+"company": "Hsbc Investdirect Financial Services (I) Limited",
+"t": "04-Dec-2026 14:09:28",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.com/content/debt/WDM/HIFSIL_04122026140818_RecordDateIntimationCP_09122026.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 14:09:28|Hsbc Investdirect Financial Services (I) Limited|Record Date Updates|https://nsearchives.nseindia.com/content/debt/WDM/HIFSIL_04122026140818_RecordDateIntimationCP_09122026.pdf"
 }
 ]
