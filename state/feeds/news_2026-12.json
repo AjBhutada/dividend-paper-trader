@@ -288,5 +288,36 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "HEROMOTOCO",
+"company": "Hero MotoCorp Limited",
+"t": "04-Dec-2026 17:18:04",
+"desc": "General Updates",
+"text": "Please find enclosed a specimen of the reminder letter sent to those shareholders whose dividend remained unpaid / unclaimed and whose shares are liable to be transferred to the Investor Education and Protection Fund Authority under Section 124(6) of the Companies Act, 2013.",
+"file": "https://nsearchives.nseindia.com/corporate/HEROMOTO_04122026171754_Stxintimation04122026.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 17:18:04|Hero MotoCorp Limited|General Updates|https://nsearchives.nseindia.com/corporate/HEROMOTO_04122026171754_Stxintimation04122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Sotac Pharmaceuticals Limited",
+"t": "04-Dec-2026 17:01:36",
+"desc": "Outcome of Board Meeting",
+"text": "Sotac Pharmaceuticals Limited has informed the Exchange regarding Outcome of Board Meeting held on December 04, 2026, regarding approval of raising funds aggregating up to Rs. 2,100 Lakhs (Up to Rupees Twenty-One Crores Only) by way of a Rights Issue of fully paid-up equity shares of face value of &#8377;10/- (Rupees Ten Only) each (\"Equity Shares\") to the eligible equity shareholders of the Company as on the Record Date.",
+"file": "https://nsearchives.nseindia.com/corporate/SOTAC_04122026170123_Outcome_F_SD.pdf",
+"rd": null,
+"amt": null,
+"key": "04-Dec-2026 17:01:36|Sotac Pharmaceuticals Limited|Outcome of Board Meeting|https://nsearchives.nseindia.com/corporate/SOTAC_04122026170123_Outcome_F_SD.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
