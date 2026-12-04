@@ -317,7 +317,7 @@ def feed_news(d):
     """Dividend-related announcements: the copies of NSE's RSS feed saved by feeds.yml (state/feeds), the feed as it is right
     now (runs about today; read again after FRESH_H hours, so the live trader's 9:05 look sees news from before the open), the
     archive's daily announcement files from 3 Dec 2026 on, and the announcements saved from NSE's website before that."""
-    items = F.load("news")
+    items = [F.enrich(dict(x)) for x in F.load("news")]      # read again with today's rules (letters' facts are kept)
     try:
         items = items + website_news(d)
     except Exception as ex:
