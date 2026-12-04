@@ -1,0 +1,48 @@
+name: nse-news-feeds
+run-name: news feeds
+# Saves the dividend news from NSE's official RSS feeds (paper/nse_feeds.py). NSE's website has refused automated downloads
+# since 3 Dec 2026; the feeds on its file archive still work but hold only the current day, so they are saved every 30
+# minutes into state/feeds/. cron-job.org starts this at :28 and :58 every hour (workflow_dispatch starts in seconds);
+# GitHub's own timer below is only a backup. Only state/feeds/ is written, so it never clashes with the trading jobs.
+on:
+  schedule:
+    - cron: "13 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: nse-feeds
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pypdf
+      - name: Read NSE's feeds and save the dividend news
+        run: python paper/nse_feeds.py
+      - name: Save to the repo
+        id: save
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/feeds
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -q -m "News feeds: $(TZ=Asia/Kolkata date +'%F %H:%M')"
+          ok=0; for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && { ok=1; break; }; git rebase --abort 2>/dev/null; sleep 10; done
+          [ "$ok" = 1 ] || { echo "::error::could not save the news to the repo"; exit 1; }
+      - name: Problem email (GitHub issue, at most one open at a time)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh issue list --state open --search "in:title Paper bot: news feed" --json number -q length)
+          if [ "$open" = "0" ]; then
+            gh issue create --title "Paper bot: news feed not saved ($(TZ=Asia/Kolkata date +'%d %b %H:%M'))" \
+              --body "@AjBhutada saving NSE's news feed failed. The next run (every 30 minutes) tries again; if it keeps failing, new dividends can be missed. Close this issue once it works again (no new issue is opened while this one is open). Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi

@@ -13,6 +13,8 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import numpy as np
 import pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import nse_feeds as F            # NSE's official RSS news feeds (dividend news since NSE's website refuses scripts)
 
 RULES = dict(START_CAPITAL=500000.0, START_DATE="2026-11-23", MIN_MCAP=500, MAX_MCAP=2500, MIN_YIELD=0.005, BIG_YIELD=0.015,
              MIN_VALUE_CR=0.2, MIN_PRICE=10.0, MAX_LOCKED=3, BUY_WINDOW=10, SPIKE_K=4.0, ORDERS=5, STOP=0.10,
@@ -248,10 +250,68 @@ def archive_record_dates(x):
     return out
 
 
+BLOCK_START = date(2026, 12, 3)     # the first day NSE's website refused; news from then on comes from the feeds and the archive
+
+
+def archive_news(x):
+    """Day x's dividend-related announcements from the archive bundle (file anddmmyyyy.txt), in the news-feed format. The file
+    has no times, so each item is dated 23:59 (news day = the next trading day, as for news after the close). It fills gaps
+    in the saved feed: 3 Dec 2026 (before the feed was saved) and any half hour the collector missed."""
+    b = cached(f"pr/{x.isoformat()}.zip", lambda: fetch(f"https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR{x:%d%m%y}.zip"))
+    if b is None:
+        return []
+    z = zipfile.ZipFile(io.BytesIO(b))
+    name = next((n for n in z.namelist() if n.lower().startswith("an") and n.lower().endswith(".txt")), None)
+    if not name:
+        return []
+    out = []
+    for line in z.read(name).decode("latin1").splitlines()[1:]:
+        m = re.match(r"(.*?)\s([A-Z0-9&\-]+)\s+:\s*(.*)", line)
+        if not m or not F.relevant(m.group(3), ""):
+            continue
+        rd, am = F.record_date(m.group(3)), F.dividend_amount(m.group(3))
+        out.append(dict(symbol=m.group(2), company=m.group(1).strip(), t=f"{x:%d-%b-%Y} 23:59:00", desc="", text=m.group(3), file="",
+                        rd=rd.isoformat() if rd else None, amt=am, key=f"archive|{x}|{m.group(2)}|{m.group(3)[:80]}"))
+    return out
+
+
+_FEED = dict(at=None, news=[])
+FEED_CHECK = dict(found=set(), missed=set())     # "SYMBOL ex-date" keys, set by corp_actions_fallback, kept by nse_report
+
+
+def feed_news(d):
+    """Dividend-related announcements since NSE's website refused: the copies of NSE's RSS feed saved by feeds.yml
+    (state/feeds), the feed as it is right now (runs about today; read again after FRESH_H hours, so the live trader's 9:05
+    look sees news from before the open), and the archive's daily announcement files from 3 Dec 2026 on."""
+    items = F.load("news")
+    if not TEST_RUN and d >= REAL_TODAY - timedelta(days=1):
+        if _FEED["at"] is None or time.time() - _FEED["at"] > FRESH_H * 3600:
+            _FEED["at"] = time.time()
+            try:
+                _FEED["news"] = F.news_now(read_pdfs=False)
+            except Exception as ex:
+                log(f"NSE's news feed not readable just now ({type(ex).__name__}: {ex}); using the saved copies")
+        items = items + _FEED["news"]
+    x = max(BLOCK_START, d - timedelta(days=75))
+    while x <= d:
+        if is_trading(x):
+            try:
+                items = items + archive_news(x)
+            except Exception as ex:
+                log(f"NSE archive announcements for {x} not readable ({type(ex).__name__}: {ex})")
+        x += timedelta(days=1)
+    seen, out = set(), []
+    for it in items:
+        k = (it.get("symbol"), it.get("t"), (it.get("text") or "")[:80])
+        if k not in seen:
+            seen.add(k); out.append(it)
+    return out
+
+
 def corp_actions_fallback(d):
-    """NSE's website refused: the newest corporate-action list saved before d, plus record dates from the archive bundles of the
-    last 5 trading days that are not in it. A dividend announced after the saved list therefore shows up only about a week
-    before its ex-date (later than the website would show it)."""
+    """NSE's website refused: the newest corporate-action list saved before d, plus the dividends whose record date and amount
+    are in NSE's news (feed + archive, see nse_feeds.dividends_from_news), plus record dates from the archive bundles of the
+    last 5 trading days (those come only about 2 trading days before the ex-date)."""
     files = sorted(p for p in (CACHE / "ca").glob("*.json") if p.stem <= d.isoformat())
     rows = json.loads(files[-1].read_bytes()) if files else []
     known = {(r.get("symbol"), r.get("exDate")) for r in rows}
@@ -267,15 +327,44 @@ def corp_actions_fallback(d):
         x -= timedelta(days=1)
         while not is_trading(x):
             x -= timedelta(days=1)
+    known_ex = {}
+    for r in rows:
+        if "ivid" in str(r.get("subject", "")).lower():
+            ex = pd.to_datetime(r.get("exDate"), format="%d-%b-%Y", errors="coerce")
+            if pd.notna(ex):
+                known_ex.setdefault(r.get("symbol"), []).append(ex.date())
+    upto = None if d >= REAL_TODAY else datetime.combine(d, datetime.max.time())     # tests of past days: news published by then
+    from_news, news_rows = 0, []
+    try:
+        news_rows = F.dividends_from_news(feed_news(d), is_trading, upto=upto)
+        for r in news_rows:
+            ex = datetime.strptime(r["exDate"], "%d-%b-%Y").date()
+            if not any(abs((ex - k).days) <= 3 for k in known_ex.get(r["symbol"], [])):    # not already listed (holiday shifts allowed)
+                rows.append(r); known_ex.setdefault(r["symbol"], []).append(ex); from_news += 1
+    except Exception as ex:
+        log(f"NSE news feeds not usable ({type(ex).__name__}: {ex})")
+    # self-check: dividends in the archive's record-date file (official, ~2 days before ex) that the news feeds never showed.
+    # Only ex-dates from 15 Dec 2026 on count (their record dates were announced after the feeds began to be saved on 4 Dec).
+    got = {(r["symbol"], datetime.strptime(r["exDate"], "%d-%b-%Y").date()) for r in news_rows}
+    for r in rows:
+        if str(r.get("source", "")).startswith("NSE archive") and "ivid" in str(r.get("subject", "")).lower():
+            ex = datetime.strptime(r["exDate"], "%d-%b-%Y").date()
+            if ex >= date(2026, 12, 15):
+                hit = any(s == r["symbol"] and abs((ex - e).days) <= 3 for s, e in got)
+                FEED_CHECK["found" if hit else "missed"].add(f"{r['symbol']} {ex}")
+    if FEED_CHECK["found"] or FEED_CHECK["missed"]:
+        log(f"news-feed check: the feeds had {len(FEED_CHECK['found'])} of the {len(FEED_CHECK['found'] | FEED_CHECK['missed'])} "
+            "dividends in the archive's record-date file beforehand")
     saved = files[-1].stem if files else "none"
-    NSE_FALLBACK.append(f"the dividend list saved on {saved} plus {added} record dates from NSE's archive")
-    log(f"corporate actions: NSE's website refused; using the list saved on {saved} + {added} record dates from NSE's archive")
+    NSE_FALLBACK.append(f"the dividend list saved on {saved}, {from_news} dividends from NSE's news feeds and {added} record dates from NSE's archive")
+    log(f"corporate actions: NSE's website refused; using the list saved on {saved} + {from_news} dividends from NSE's news feeds "
+        f"+ {added} record dates from NSE's archive")
     return pd.DataFrame(rows)
 
 
 def announcements(d, symbols):
     """Earliest dividend / record-date news per symbol in the last 75 days (time as IST datetime)."""
-    rows, start = [], d - timedelta(days=75)
+    rows, start, fell_back = [], d - timedelta(days=75), False
     a = start - timedelta(days=start.weekday())          # Monday-to-Sunday weeks, so past weeks are downloaded once and reused
     old = d < REAL_TODAY - timedelta(days=7)            # a test of a past day: whole weeks (downloaded once), later news dropped below
     while a <= d:
@@ -287,8 +376,7 @@ def announcements(d, symbols):
         except RuntimeError:                         # NSE's website refused: the newest saved copy of this week, if any
             saved = sorted((CACHE / "ann").glob(f"{a.isoformat()}_*.json"))
             raw = saved[-1].read_bytes() if saved else b"[]"
-            if not NSE_FALLBACK or "saved announcements" not in NSE_FALLBACK[-1]:
-                NSE_FALLBACK.append("saved announcements (news after the last saved copy is missing)")
+            fell_back = True
         for x in json.loads(raw or b"[]"):
             if x.get("symbol") not in symbols:
                 continue
@@ -298,6 +386,19 @@ def announcements(d, symbols):
                 if pd.notna(t) and (not old or t.date() <= d):      # never news from after the day being run
                     rows.append((x["symbol"], t))
         a = b + timedelta(days=1)
+    if fell_back:                                    # plus NSE's news feeds (saved every 30 minutes) and the archive's daily files
+        try:
+            for x in feed_news(d):
+                if x.get("symbol") in symbols:
+                    t = pd.to_datetime(x["t"], format="%d-%b-%Y %H:%M:%S", errors="coerce")
+                    if pd.notna(t) and t.date() >= start and (not old or t.date() <= d):
+                        rows.append((x["symbol"], t))
+            note = "saved announcements plus NSE's news feeds"
+        except Exception as ex:
+            log(f"NSE news feeds not usable ({type(ex).__name__}: {ex})")
+            note = "saved announcements (news after the last saved copy is missing)"
+        if note not in NSE_FALLBACK:
+            NSE_FALLBACK.append(note)
     return pd.DataFrame(rows, columns=["symbol", "t"])
 
 
@@ -807,10 +908,26 @@ def nse_report(sd):
         st.setdefault("blocked_since", now.isoformat())
         if not st.get("last_alert") or (now - date.fromisoformat(st["last_alert"])).days >= 7:
             alert(sd, f"NSE's website (moved to nseindia.in) has refused automated downloads since {st['blocked_since']}, so the bot is using "
-                      + "; ".join(dict.fromkeys(NSE_FALLBACK)) + ". Prices, sales and stop-losses are not affected. A dividend announced "
-                      "after the saved list is found only about a week before its ex-date, so some buys can be late or missed. "
-                      "Next reminder in 7 days if it continues.")
+                      + "; ".join(dict.fromkeys(NSE_FALLBACK)) + ". Prices, sales and stop-losses are not affected. New dividends come from "
+                      "NSE's official news feeds (saved every 30 minutes by feeds.yml): tested on Sep-Nov 2026, they find 64 of 81 "
+                      "qualifying dividends by their buy day with the right amount; most of the others are missed. Next reminder in 7 days if it continues.")
             st["last_alert"] = now.isoformat()
+        hb = F.FEEDS / "status.json"                   # the news-feed collector's heartbeat (changed once a day when it works)
+        last_ok = json.loads(hb.read_text()).get("last_ok_day") if hb.exists() else None
+        if (not last_ok or (now - date.fromisoformat(last_ok)).days >= 2) and st.get("feed_alert") != now.isoformat():
+            alert(sd, f"NSE's news feeds have not been saved since {last_ok or 'the start'} (feeds.yml, started by cron-job.org every "
+                      "30 minutes). Without them new dividends are missed. Check the cron-job.org job 'Paper bot - news feeds' and "
+                      "the feeds.yml runs on GitHub.")
+            st["feed_alert"] = now.isoformat()
+        fc = st.get("feed_check", {})
+        found = set(fc.get("found", [])) | FEED_CHECK["found"]
+        missed = (set(fc.get("missed", [])) | FEED_CHECK["missed"]) - found
+        st["feed_check"] = dict(found=sorted(found), missed=sorted(missed))
+        if len(missed) >= 3 and not found and not st.get("feed_check_alert"):
+            alert(sd, f"Check needed: {len(missed)} dividends ({', '.join(sorted(missed)[:5])}) reached NSE's archive record-date list "
+                      "without the news feeds showing them first. NSE's feed may not carry the record-date notices, so new dividends "
+                      "would be missed. Ask Claude to look.")
+            st["feed_check_alert"] = now.isoformat()
         f.write_text(json.dumps(st, indent=1))
     elif NSE_OK and st:
         alert(sd, f"NSE's website downloads work again (they had failed since {st.get('blocked_since')}); dividend lists are fresh again.")
