@@ -8,7 +8,7 @@ Runs once per trading day after the close. For day D it:
 Rules are the ones chosen in the 5-year backtest (see RULES below). Data: NSE public files/APIs and Upstox public candles.
 Usage: python paper/engine.py [--date YYYY-MM-DD] [--state DIR]
 """
-import argparse, gzip, http.cookiejar, io, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
+import argparse, gzip, hashlib, http.cookiejar, io, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import numpy as np
@@ -269,21 +269,59 @@ def archive_news(x):
         m = re.match(r"(.*?)\s([A-Z0-9&\-]+)\s+:\s*(.*)", line)
         if not m or not F.relevant(m.group(3), ""):
             continue
-        rd, am = F.record_date(m.group(3)), F.dividend_amount(m.group(3))
-        out.append(dict(symbol=m.group(2), company=m.group(1).strip(), t=f"{x:%d-%b-%Y} 23:59:00", desc="", text=m.group(3), file="",
-                        rd=rd.isoformat() if rd else None, amt=am, key=f"archive|{x}|{m.group(2)}|{m.group(3)[:80]}"))
+        out.append(F.enrich(dict(symbol=m.group(2), company=m.group(1).strip(), t=f"{x:%d-%b-%Y} 23:59:00", desc="", text=m.group(3), file="",
+                                 key=f"archive|{x}|{m.group(2)}|{m.group(3)[:80]}")))
     return out
 
 
 _FEED = dict(at=None, news=[])
+_WEB = {}
 FEED_CHECK = dict(found=set(), missed=set())     # "SYMBOL ex-date" keys, set by corp_actions_fallback, kept by nse_report
+LETTERS_OK = False                               # read companies' letters for missing amounts (the evening run; main() sets it)
+
+
+def website_news(d):
+    """Dividend-related announcements saved from NSE's website before it refused (.cache/ann weekly copies, newest copy of
+    each week), in the news-feed format: amounts the boards recommended or declared before 3 Dec 2026 count for record dates
+    announced later."""
+    lo = min(d, BLOCK_START) - timedelta(days=200)
+    key = (lo, min(d, BLOCK_START))
+    if key not in _WEB:
+        newest = {}
+        for p in sorted((CACHE / "ann").glob("*.json")):
+            newest[p.stem.split("_")[0]] = p                 # several copies of a week: the last (newest) one
+        out, seen = [], set()
+        for wk, p in sorted(newest.items()):
+            if not (lo - timedelta(days=7)).isoformat() <= wk <= min(d, BLOCK_START).isoformat():
+                continue
+            try:
+                raw = json.loads(p.read_bytes() or b"[]")
+            except ValueError:
+                continue
+            for x in raw:
+                txt, desc = x.get("attchmntText") or "", x.get("desc") or ""
+                t = pd.to_datetime(x.get("exchdisstime") or x.get("an_dt"), format="%d-%b-%Y %H:%M:%S", errors="coerce")
+                if pd.isna(t) or not F.relevant(txt, desc) or not (lo <= t.date() < BLOCK_START) or t.date() > d:
+                    continue
+                k = (x.get("symbol"), x.get("seq_id") or (t, txt[:80]))
+                if k in seen:
+                    continue
+                seen.add(k)
+                out.append(F.enrich(dict(symbol=x.get("symbol"), company=x.get("sm_name") or "", t=t.strftime("%d-%b-%Y %H:%M:%S"),
+                                         desc=desc, text=txt, file=x.get("attchmntFile") or "", key=f"web|{k}")))
+        _WEB[key] = out
+    return _WEB[key]
 
 
 def feed_news(d):
-    """Dividend-related announcements since NSE's website refused: the copies of NSE's RSS feed saved by feeds.yml
-    (state/feeds), the feed as it is right now (runs about today; read again after FRESH_H hours, so the live trader's 9:05
-    look sees news from before the open), and the archive's daily announcement files from 3 Dec 2026 on."""
+    """Dividend-related announcements: the copies of NSE's RSS feed saved by feeds.yml (state/feeds), the feed as it is right
+    now (runs about today; read again after FRESH_H hours, so the live trader's 9:05 look sees news from before the open), the
+    archive's daily announcement files from 3 Dec 2026 on, and the announcements saved from NSE's website before that."""
     items = F.load("news")
+    try:
+        items = items + website_news(d)
+    except Exception as ex:
+        log(f"saved website announcements not readable ({type(ex).__name__}: {ex})")
     if not TEST_RUN and d >= REAL_TODAY - timedelta(days=1):
         if _FEED["at"] is None or time.time() - _FEED["at"] > FRESH_H * 3600:
             _FEED["at"] = time.time()
@@ -308,6 +346,37 @@ def feed_news(d):
     return out
 
 
+def letters_for_missing_amounts(items, d, limit=12):
+    """Record dates in the news whose dividend amount is still unknown (ex-date ahead): read that company's recent letters that
+    mention a dividend but state no amount (newest first, at most `limit` per run, each letter read once and kept in
+    .cache/letters), and add what they say to the items. Run by the evening job only (letters download slowly)."""
+    pending = []
+    F.dividends_from_news(items, is_trading, pending=pending)
+    pending = {s for s, X in pending if X > d}
+    if not pending:
+        return items
+    todo = [it for it in items if it.get("symbol") in pending and it.get("amt") is None and it.get("pdf_amt") is None
+            and str(it.get("file") or "").lower().endswith(".pdf") and "dividend" in f"{it.get('text')} {it.get('desc')}".lower()]
+    todo.sort(key=lambda it: datetime.strptime(it["t"], "%d-%b-%Y %H:%M:%S"), reverse=True)
+    n = 0
+    for it in todo:
+        url = it["file"].replace("nsearchives.nseindia.in/", "nsearchives.nseindia.com/")
+        name = f"letters/{hashlib.md5(url.encode()).hexdigest()}.json"
+        if not (CACHE / name).exists():
+            if n >= limit:
+                continue
+            n += 1
+        try:
+            facts = json.loads(cached(name, lambda: json.dumps(F.letter_facts(F.letter_text(F.get(url, tries=2)), F.face_value(it["symbol"])),
+                                                                   default=str).encode()))
+        except Exception as ex:
+            log(f"letter of {it['symbol']} not readable ({type(ex).__name__})"); continue
+        it.update(pdf_rd=facts[0], pdf_amt=facts[1], pdf_rec=facts[2])
+    if n:
+        log(f"read {n} companies' letters for dividends whose amount was not in NSE's short texts ({', '.join(sorted(pending))})")
+    return items
+
+
 def corp_actions_fallback(d):
     """NSE's website refused: the newest corporate-action list saved before d, plus the dividends whose record date and amount
     are in NSE's news (feed + archive, see nse_feeds.dividends_from_news), plus record dates from the archive bundles of the
@@ -327,6 +396,15 @@ def corp_actions_fallback(d):
         x -= timedelta(days=1)
         while not is_trading(x):
             x -= timedelta(days=1)
+    try:                                         # NSE's corporate-action RSS feed (saved by feeds.yml): actions about to go ex
+        for r in F.load("actions", 3):
+            if r.get("symbol") and r.get("exDate") and (r["symbol"], r["exDate"]) not in known:
+                rows.append(dict(symbol=r["symbol"], series=r.get("series") or "EQ", exDate=r["exDate"], recDate=r.get("recDate", ""),
+                                 subject=re.sub(r"\bR[SE]\.?(?=\s*\d)", "Rs", r.get("subject", ""), flags=re.I),
+                                 comp=r.get("comp", ""), source="NSE corporate-action feed"))
+                known.add((r["symbol"], r["exDate"])); added += 1
+    except Exception as ex:
+        log(f"saved corporate-action feed not readable ({type(ex).__name__}: {ex})")
     known_ex = {}
     for r in rows:
         if "ivid" in str(r.get("subject", "")).lower():
@@ -336,11 +414,18 @@ def corp_actions_fallback(d):
     upto = None if d >= REAL_TODAY else datetime.combine(d, datetime.max.time())     # tests of past days: news published by then
     from_news, news_rows = 0, []
     try:
-        news_rows = F.dividends_from_news(feed_news(d), is_trading, upto=upto)
+        items = feed_news(d)
+        if LETTERS_OK and d >= REAL_TODAY:
+            items = letters_for_missing_amounts(items, d)
+        news_rows = F.dividends_from_news(items, is_trading, upto=upto)
         for r in news_rows:
             ex = datetime.strptime(r["exDate"], "%d-%b-%Y").date()
             if not any(abs((ex - k).days) <= 3 for k in known_ex.get(r["symbol"], [])):    # not already listed (holiday shifts allowed)
                 rows.append(r); known_ex.setdefault(r["symbol"], []).append(ex); from_news += 1
+        have = {(r.get("symbol"), r.get("exDate"), str(r.get("subject", ""))[:12]) for r in rows}
+        for r in F.other_actions_from_news(items, is_trading):         # bonus / split / rights record dates, for the 'nearby' rule
+            if (r["symbol"], r["exDate"], r["subject"][:12]) not in have:
+                rows.append(r)
     except Exception as ex:
         log(f"NSE news feeds not usable ({type(ex).__name__}: {ex})")
     # self-check: dividends in the archive's record-date file (official, ~2 days before ex) that the news feeds never showed.
@@ -362,9 +447,34 @@ def corp_actions_fallback(d):
     return pd.DataFrame(rows)
 
 
+def news_day_of(t):
+    """First trading day an order can go in after news at time t (IST, naive): the same day before 9:15, else the next."""
+    d = t.date()
+    if (t.hour, t.minute) < (9, 15) and is_trading(d):
+        return d
+    return tdays(d if is_trading(d) else tdays(d, -1), 1)
+
+
+def first_seen_load():
+    """When this bot first saw each dividend ('SYMBOL|ex-date' -> 'YYYY-MM-DD HH:MM' IST), kept in the state folder: a dividend
+    can only be bought from the first trading day after the bot knew of it. A missing file means the first run with this rule:
+    every dividend listed then counts as seen at its own news (so nothing already planned moves)."""
+    f = STATE_DIR / "first_seen.json"
+    try:
+        return json.loads(f.read_text())
+    except (OSError, ValueError):
+        return {"_seeding": True}
+
+
+def first_seen_save(seen, today):
+    keep = {k: v for k, v in seen.items() if not k.startswith("_") and k.split("|")[-1] >= (today - timedelta(days=60)).isoformat()}
+    (STATE_DIR / "first_seen.json").write_text(json.dumps(keep, indent=0, sort_keys=True))
+
+
 def announcements(d, symbols):
-    """Earliest dividend / record-date news per symbol in the last 75 days (time as IST datetime)."""
-    rows, start, fell_back = [], d - timedelta(days=75), False
+    """Dividend / record-date news per symbol in the last 150 days (the research's window; time as IST datetime;
+    rec = a record-date announcement)."""
+    rows, start, fell_back = [], d - timedelta(days=150), False
     a = start - timedelta(days=start.weekday())          # Monday-to-Sunday weeks, so past weeks are downloaded once and reused
     old = d < REAL_TODAY - timedelta(days=7)            # a test of a past day: whole weeks (downloaded once), later news dropped below
     while a <= d:
@@ -384,7 +494,7 @@ def announcements(d, symbols):
             if "dividend" in txt.lower() or "record date" in txt.lower():
                 t = pd.to_datetime(x.get("exchdisstime") or x.get("an_dt"), format="%d-%b-%Y %H:%M:%S", errors="coerce")
                 if pd.notna(t) and (not old or t.date() <= d):      # never news from after the day being run
-                    rows.append((x["symbol"], t))
+                    rows.append((x["symbol"], t, "record date" in txt.lower()))
         a = b + timedelta(days=1)
     if fell_back:                                    # plus NSE's news feeds (saved every 30 minutes) and the archive's daily files
         try:
@@ -392,14 +502,14 @@ def announcements(d, symbols):
                 if x.get("symbol") in symbols:
                     t = pd.to_datetime(x["t"], format="%d-%b-%Y %H:%M:%S", errors="coerce")
                     if pd.notna(t) and t.date() >= start and (not old or t.date() <= d):
-                        rows.append((x["symbol"], t))
+                        rows.append((x["symbol"], t, "record date" in f"{x.get('desc') or ''} {x.get('text') or ''}".lower()))
             note = "saved announcements plus NSE's news feeds"
         except Exception as ex:
             log(f"NSE news feeds not usable ({type(ex).__name__}: {ex})")
             note = "saved announcements (news after the last saved copy is missing)"
         if note not in NSE_FALLBACK:
             NSE_FALLBACK.append(note)
-    return pd.DataFrame(rows, columns=["symbol", "t"])
+    return pd.DataFrame(rows, columns=["symbol", "t", "rec"])
 
 
 def mtf_lists(d):
@@ -574,24 +684,55 @@ def evaluate_signals(today, H, T, meta, pos, kite, ups, groww, ISIN):
     shares = pd.read_csv(ROOT / "paper/lists/shares.csv").set_index("symbol").shares
     held = {p["symbol"] for p in pos}
     rows, due = [], []
-    for e in divs.groupby(["symbol", "ex"], as_index=False).agg(div=("div", "sum"), subject=("subject", " | ".join)).itertuples():
+    for col in ("known", "source"):
+        if col not in divs.columns:
+            divs[col] = None
+    live_day = not TEST_RUN and today >= REAL_TODAY and STATE_DIR is not None
+    seen = first_seen_load() if live_day else {}
+    now = datetime.now(IST).replace(tzinfo=None)
+    for e in divs.groupby(["symbol", "ex"], as_index=False).agg(div=("div", "sum"), subject=("subject", " | ".join),
+                                                                 known=("known", "max"), source=("source", "first")).itertuples():
         s, X = e.symbol, e.ex
         C = tdays(X, -1)
+        # news day = the research's rule: the first record-date announcement since the stock's previous dividend (else its
+        # first dividend news since then; else the legal minimum notice, X-4); never before the dividend's amount and record
+        # date were both in NSE's news ('known', news-feed rows) nor before this bot first saw the dividend (live days).
+        prev = CA[(CA.symbol == s) & (CA["div"] > 0) & (CA.ex < X)].ex.max() if len(CA) else None
         g = ann[ann.symbol == s]
+        if prev is not None and pd.notna(prev):
+            g = g[g.t.dt.date > prev]
         if len(g):
-            t = g.t.min()
-            news_day = t.date() if (t.hour, t.minute) < (9, 15) and is_trading(t.date()) else tdays(t.date() if is_trading(t.date()) else tdays(t.date(), -1), 1)
+            gr = g[g.rec.astype(bool)]
+            news_t = (gr if len(gr) else g).t.min().to_pydatetime()
+            news_day = news_day_of(news_t)
         else:
-            news_day = tdays(X, -4)
+            news_t, news_day = None, tdays(X, -4)
+        if isinstance(e.known, str) and e.known:
+            news_day = max(news_day, news_day_of(datetime.strptime(e.known, "%d-%b-%Y %H:%M:%S")))
+        if live_day:
+            key = f"{s}|{X}"
+            if key not in seen:                      # the first run with this file treats every listed dividend as seen at its news
+                first = (news_t or datetime.combine(news_day, datetime.min.time())) if seen.get("_seeding") else now
+                seen[key] = first.strftime("%Y-%m-%d %H:%M")
+            news_day = max(news_day, news_day_of(datetime.strptime(seen[key], "%Y-%m-%d %H:%M")))
         buy_day = max(tdays(X, -RULES["BUY_WINDOW"]), news_day)
-        st = dict(symbol=s, ex_date=X.isoformat(), last_cum_day=C.isoformat(), dividend=e.div, buy_day=buy_day.isoformat(), status="", reason="")
+        div = e.div
+        st = dict(symbol=s, ex_date=X.isoformat(), last_cum_day=C.isoformat(), dividend=div, buy_day=buy_day.isoformat(), status="", reason="")
         h = H[H.symbol == s].sort_values("date")
         win = h[h.date <= tdays(X, -21).isoformat()].tail(60)
         c21 = win.close.iloc[-1] if len(win) else (h.close.iloc[-1] if len(h) else np.nan)
-        y = e.div / c21 if np.isfinite(c21) and c21 > 0 else np.nan
+        reasons = []
+        if str(e.source or "").startswith("NSE news feed") and np.isfinite(c21) and c21 > 0 and div / c21 > 0.2:
+            fv = F.face_value(s)                 # NSE's text sometimes gives a percentage as rupees ('Rs. 125' for 125% of Rs 1)
+            if fv and 0 < div * fv / 100 / c21 <= 0.2:
+                log(f"{s}: dividend Rs {div:g} read from the news is {100 * div / c21:.0f}% of the price; taken as {div:g}% of the "
+                    f"Rs {fv:g} face value = Rs {div * fv / 100:g}")
+                div = round(div * fv / 100, 4); st["dividend"] = div
+            else:
+                reasons.append(f"dividend Rs {div:g} read from the news is {100 * div / c21:.0f}% of the price: looks wrong")
+        y = div / c21 if np.isfinite(c21) and c21 > 0 else np.nan
         mc = shares.get(s, np.nan) * c21
         st.update(dividend_pct=round(100 * y, 2) if np.isfinite(y) else None, mcap_cr=round(mc) if np.isfinite(mc) else None)
-        reasons = []
         if not len(h) or s not in T.index:
             reasons.append("no recent price")
         else:
@@ -642,6 +783,8 @@ def evaluate_signals(today, H, T, meta, pos, kite, ups, groww, ISIN):
             st["range"] = ("below 500 cr" if mc < RULES["MIN_MCAP"] else "500-2,500 cr (priority)" if mc <= RULES["MAX_MCAP"] else
                            f"2,500-{top_cap:,.0f} cr (idle money)" if mc <= top_cap else f"above {top_cap:,.0f} cr")
         rows.append(st)
+    if live_day:
+        first_seen_save(seen, today)
     # same-day signals: Rs 500-2,500 cr first, then bigger dividend first. A Rs 2,500-8,000 cr stock is bought only with idle
     # money: after paying for it, at least tier2_reserve_frac (20%) of the account must stay free for Rs 500-2,500 cr dividends.
     buys, cash_left = [], meta["cash"]
@@ -909,8 +1052,9 @@ def nse_report(sd):
         if not st.get("last_alert") or (now - date.fromisoformat(st["last_alert"])).days >= 7:
             alert(sd, f"NSE's website (moved to nseindia.in) has refused automated downloads since {st['blocked_since']}, so the bot is using "
                       + "; ".join(dict.fromkeys(NSE_FALLBACK)) + ". Prices, sales and stop-losses are not affected. New dividends come from "
-                      "NSE's official news feeds (saved every 30 minutes by feeds.yml): tested on Sep-Nov 2026, they find 64 of 81 "
-                      "qualifying dividends by their buy day with the right amount; most of the others are missed. Next reminder in 7 days if it continues.")
+                      "NSE's official news feeds and the companies' letters (saved every 30 minutes by feeds.yml): tested on Sep-Nov "
+                      "2026, all 81 qualifying dividends were found with the right amount, 75 on the research's buy day and 6 a few "
+                      "days later (their amount was not yet announced on that day). Next reminder in 7 days if it continues.")
             st["last_alert"] = now.isoformat()
         hb = F.FEEDS / "status.json"                   # the news-feed collector's heartbeat (changed once a day when it works)
         last_ok = json.loads(hb.read_text()).get("last_ok_day") if hb.exists() else None
@@ -948,6 +1092,7 @@ if __name__ == "__main__":
     ap.add_argument("--date"); ap.add_argument("--state", default=str(ROOT / "state")); ap.add_argument("--start"); ap.add_argument("--out", default=str(ROOT)); ap.add_argument("--no-report", action="store_true")
     a = ap.parse_args()
     TEST_RUN = bool(a.start)
+    LETTERS_OK = not TEST_RUN                   # the evening run may read companies' letters for missing dividend amounts
     _n = datetime.now(IST)
     if not a.date and os.environ.get("GITHUB_EVENT_NAME") == "schedule" and _n.weekday() < 5 and "08:15" <= _n.strftime("%H:%M") < "15:45":
         print(f"{_n:%H:%M}: GitHub started this evening run late, in market hours; skipped so it does not clash with the live trader. "

@@ -12,12 +12,14 @@ the announcement times give the news day exactly as before, and the record date 
 (dividends_from_news below). When NSE's short text about a dividend has no amount or no record date, the attached PDF
 letter is read (first pages, if pypdf is installed; only by feeds.yml, as the archive serves PDFs slowly).
 
-Tested on Sep-Nov 2026 (the announcements the bot had saved from NSE's website, run through dividends_from_news): of 81
-dividends that passed the rules, 64 were known by the rule's buy day with the right amount (57 from the short texts alone,
-7 more from the letters), 1 with a wrong amount, 11 only after the buy day (missed) and 5 not at all. The archive's
-record-date file alone (the fallback before this) had 5 in time. NSE's daily archive file of announcements (an...txt) leaves
-out most "Record Date" notices, so it cannot replace the feed; whether the feed carries all of them is checked by
-engine.py (FEED_CHECK) against the archive's record-date file, with an alert if it does not.
+Tested on Sep-Nov 2026 (the announcements the bot had saved from NSE's website + their letters, run through
+dividends_from_news; scratchpad val_v2.py): all 81 dividends that passed the rules were found with the right amount. 75 were
+known on the research's buy day (max(ex-10, first record-date announcement since the previous dividend)); 6 only 2-13 days
+later, because on the research's day the company had not yet announced the amount (BSOFT, IGPL, INSECTICID, SASKEN: record
+date first, amount at a later board meeting) or the dividend at all (GOLDIAM, SIYSIL: the research counted an earlier
+bonus record date). The archive's record-date file alone (the fallback before this) had 5 in time. NSE's daily archive
+file of announcements (an...txt) leaves out most "Record Date" notices, so it cannot replace the feed; whether the feed
+carries all of them is checked by engine.py (FEED_CHECK) against the archive's record-date file, with an alert if not.
 
   python paper/nse_feeds.py            collect now and save (what feeds.yml runs)
   python paper/nse_feeds.py --dry      collect and show what is new, save nothing
@@ -52,7 +54,7 @@ def get(url, tries=3):
 # ---------------------------------------------------------------- reading NSE's short texts
 MON = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
 DATE_PATS = [(rf"(\d{{1,2}})(?:st|nd|rd|th)?(?:\s+day\s+of)?[\s\-./,]+({MON})[\s\-./,]+(\d{{4}})", "dmy"),
-             (rf"({MON})[\s\-./]+(\d{{1,2}})(?:st|nd|rd|th)?,?[\s\-./]+(\d{{4}})", "mdy"),
+             (rf"({MON})[\s\-./]+(\d{{1,2}})(?:st|nd|rd|th)?(?:\s*,\s*|[\s\-./]+)(\d{{4}})", "mdy"),     # 'November 13 , 2026' too
              (r"(\d{1,2})[\-./](\d{1,2})[\-./](\d{4})", "num")]
 AMT = r"(?:Rs\.?|Re\.?|INR|₹)\s*/?-?\s*(\d*\.?\d+)"
 
@@ -80,21 +82,29 @@ def dates_in(s):
 
 def record_date(text):
     """NSE's standard wording '... Record date for the purpose of Dividend is 09-Oct-2026.', else a date right after
-    'record date' or right before it ('has fixed Wednesday, 11th November, 2026 as record date'), in a text about a dividend."""
+    'record date' (or further on in the same sentence: 'Record Date to determine ... will be Friday, July 10, 2026'), or right
+    before it ('Friday, November 13, 2026 has been fixed as the Record Date'), in a text about a dividend. A book closure
+    ('closure of the Register of Members ... from Saturday, September 19, 2026') gives the day before it starts."""
     s = clean(text)
+    m = re.search(r"record date for the purpose of (.{0,90}?) is (\d{1,2}-[A-Za-z]{3}-\d{4})", s, re.I)
+    if m and re.search(r"dividend|\bdiv\b|\b(?:DI|FD|ID|SD)\b", m.group(1), re.I):     # NSE also writes 'DI' (interim) and 'FD' (final)
+        return datetime.strptime(m.group(2), "%d-%b-%Y").date()
     if "dividend" not in s.lower():
         return None
-    m = re.search(r"record date for the purpose of (.{0,90}?dividend.{0,60}?) is (\d{1,2}-[A-Za-z]{3}-\d{4})", s, re.I)
-    if m:
-        return datetime.strptime(m.group(2), "%d-%b-%Y").date()
     if re.search(r"cancel|revised|postpone", s, re.I):
         return None
     ds = dates_in(s)
     for k in re.finditer(r"record date", s, re.I):
         after = [d for a, b, d in ds if 0 <= a - k.end() <= 60]
-        before = [d for a, b, d in ds if 0 <= k.start() - b <= 25]
-        if after or before:
-            return (after or before)[0]
+        before = [d for a, b, d in ds if 0 <= k.start() - b <= 50]           # the closest one ('held on 5th Nov ... fixed 11th Nov as')
+        further = [d for a, b, d in ds if 60 < a - k.end() <= 160 and not re.search(r"\.\s+[A-Z]", s[k.end():a])]
+        if after or before or further:
+            return after[0] if after else before[-1] if before else further[0]
+    bc = re.search(r"book closure|closure of (?:the )?register of members", s, re.I)
+    if bc:
+        later = [d for a, b, d in ds if 0 <= a - bc.end() <= 160]
+        if later:
+            return later[0] - timedelta(days=1)
     return None
 
 
@@ -103,10 +113,42 @@ def dividend_amount(text):
     several dividends in one text are added up. None if the text states no amount."""
     s = clean(text)
     tot, seen = 0.0, False
-    for m in re.finditer(rf"(?:declared|recommended|approved|declare|recommend)\b.{{0,60}}?dividend.{{0,60}}?{AMT}\s*(?:/-)?\s*"
+    for m in re.finditer(rf"(?:declar\w*|recommend\w*|approv\w*)\b.{{0,60}}?dividend.{{0,60}}?{AMT}\s*(?:/-)?\s*"
                          rf"(?:\([^)]*\)\s*)?(?:per|/)\s*(?:equity\s+)?share", s, re.I):
         tot += float(m.group(1)); seen = True
     return round(tot, 4) if seen else None
+
+
+PCT = r"(\d{1,4}(?:\.\d{1,2})?)\s*(?:%|o/o|per\s?cent\b)"
+
+
+def percent_amount(text, face_value):
+    """A dividend stated only as a percentage of the face value ('Interim Dividend of 250% (i.e. ...) on a face value of Rs 2'
+    -> 5.0; 'INTERIM DIVIDEND OF 20% OF FACE VALUE'). Needs the face value from NSE's equity list."""
+    if not face_value:
+        return None
+    s = clean(text)
+    m = (re.search(rf"dividend\s+(?:of|@|at the rate of|at a rate of|at)\s+{PCT}", s, re.I)
+         or re.search(rf"dividend\b.{{0,60}}?{PCT}\s*(?:\(\s*)?(?:i\.e\.?\s*)?of\s+(?:the\s+)?face value", s, re.I))
+    return round(float(m.group(1)) / 100 * face_value, 4) if m else None
+
+
+def amount_in(text, face_value=None, letter=False):
+    """The dividend per share a text states: NSE's standard wording, else (for a company's own declaration, or a letter) the
+    first amount after 'dividend', else a percentage of the face value."""
+    am = dividend_amount(text)
+    if am is None and (letter or re.search(r"declar|recommend|approv", str(text or ""), re.I)):
+        am = letter_amount(text)
+    if am is None and (letter or re.search(r"declar|recommend|approv", str(text or ""), re.I)):
+        am = percent_amount(text, face_value)
+    return am
+
+
+def recommended(text):
+    """True for a dividend the board only recommended (a final dividend, paid after the shareholders approve it at the AGM,
+    usually 1-4 months later), as opposed to one it declared."""
+    s = str(text or "")
+    return bool(re.search(r"recommend", s, re.I)) and not re.search(r"\bdeclared\b", s, re.I)
 
 
 KIND = r"((?:(?:1st|2nd|3rd|first|second|third|fourth|special|interim|final)\s+){0,3})"
@@ -124,7 +166,9 @@ def letter_amount(text):
         win = s[m.end():m.end() + 70]
         for a in re.finditer(AMT, win, re.I):
             before, after = win[:a.start()], win[a.end():]
-            if re.search(r"face value\s*(?:of)?\s*$", before, re.I) or re.search(r"crore|lakh|lac", after[:12], re.I):
+            if re.search(r"face value\s*(?:of)?\s*$|shares?\s+of\s*$", before, re.I) or re.search(r"^\s*(?:/-)?\s*each", after, re.I):
+                continue                                   # the face value ('per equity share of Rs. 10/- each'), not the dividend
+            if re.search(r"crore|lakh|lac", after[:12], re.I):
                 break
             if re.search(r"^\s*(?:/-)?\s*(?:\([^)]*\)\s*)?(?:per|/|each|for every)|^\s*(?:/-)?\s*\(", after, re.I) \
                     or re.search(r"\bof\s*$|@\s*$|i\.e\.?\s*$", before, re.I):
@@ -137,24 +181,34 @@ def letter_amount(text):
     return round(sum(found.values()), 4)
 
 
-def pdf_facts(url):
-    """(record date, amount) from the first pages of the attached letter; (None, None) if it cannot be read."""
+def letter_text(b):
+    """Text of the first 4 pages of a PDF letter (bytes); '' if it cannot be read."""
     try:
         from pypdf import PdfReader
         import logging
         logging.getLogger("pypdf").setLevel(logging.ERROR)
     except ImportError:
-        return None, None
+        return ""
     try:
-        b = get(url, tries=2)
         if not b or len(b) > PDF_MAX_BYTES or not b.startswith(b"%PDF"):
-            return None, None
-        r = PdfReader(io.BytesIO(b))
-        s = " ".join((p.extract_text() or "") for p in r.pages[:4])
-        am = dividend_amount(s)
-        return record_date(s), (am if am is not None else letter_amount(s))
+            return ""
+        return " ".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(b)).pages[:4])
     except Exception:
-        return None, None
+        return ""
+
+
+def letter_facts(s, face_value=None):
+    """(record date, amount, recommended?) from a letter's text."""
+    return record_date(s), amount_in(s, face_value, letter=True), recommended(s[:4000])
+
+
+def pdf_facts(url, face_value=None):
+    """(record date, amount, recommended?) from the first pages of the attached letter; (None, None, False) if unreadable."""
+    try:
+        s = letter_text(get(url, tries=2))
+    except Exception:
+        s = ""
+    return letter_facts(s, face_value) if s else (None, None, False)
 
 
 # ---------------------------------------------------------------- the feeds
@@ -179,17 +233,32 @@ def norm_name(s):
 _names = None
 
 
+_fv = {}
+
+
 def name_map():
-    """NSE's equity list (EQUITY_L.csv on the archive): company name -> symbol, and the set of symbols."""
+    """NSE's equity list (EQUITY_L.csv on the archive): company name -> symbol, and the set of symbols (face values kept in _fv)."""
     global _names
     if _names is None:
         try:
             rows = list(csv.reader(io.StringIO(get(EQUITY_URL).decode("utf-8", "replace"))))
+            head = [h.strip().upper() for h in rows[0]]
+            k = head.index("FACE VALUE") if "FACE VALUE" in head else None
             syms = {r[0].strip() for r in rows[1:] if r}
             _names = ({norm_name(r[1]): r[0].strip() for r in rows[1:] if len(r) > 1}, syms)
+            for r in rows[1:]:
+                try:
+                    _fv[r[0].strip()] = float(r[k])
+                except (TypeError, ValueError, IndexError):
+                    pass
         except Exception:
             _names = ({}, set())
     return _names
+
+
+def face_value(symbol):
+    name_map()
+    return _fv.get(symbol)
 
 
 def symbol_of(title, link):
@@ -224,14 +293,25 @@ def news_now(read_pdfs=True, known=None):
         x = dict(symbol=symbol_of(it["title"], it["link"]), company=it["title"], t=t.strftime("%d-%b-%Y %H:%M:%S"),
                  desc=subject, text=text, file=it["link"], rd=None, amt=None)
         x["key"] = f"{x['t']}|{x['company']}|{subject}|{it['link']}"
-        rd, amt = record_date(text), dividend_amount(text)
-        x["rd"], x["amt"] = rd.isoformat() if rd else None, amt
-        if read_pdfs and (known is None or x["key"] not in known) and (amt is None or rd is None) and it["link"].lower().endswith(".pdf") \
-                and "dividend" in f"{text} {subject}".lower() and "/content/debt/" not in it["link"]:
-            prd, pamt = pdf_facts(it["link"])
-            x["pdf_rd"], x["pdf_amt"] = (prd.isoformat() if prd else None), pamt
+        enrich(x)
+        if read_pdfs and (known is None or x["key"] not in known) and (x["amt"] is None or x["rd"] is None) \
+                and it["link"].lower().endswith(".pdf") and "dividend" in f"{text} {subject}".lower() and "/content/debt/" not in it["link"]:
+            prd, pamt, prec = pdf_facts(it["link"], face_value(x["symbol"]))
+            x["pdf_rd"], x["pdf_amt"], x["pdf_rec"] = (prd.isoformat() if prd else None), pamt, prec
         out.append(x)
     return out
+
+
+def enrich(x):
+    """Record date, amount and 'recommended?' read from an item's short text (x: symbol, desc, text)."""
+    s = f"{x.get('text') or ''} {x.get('desc') or ''}"
+    rd = record_date(x.get("text"))
+    x["rd"] = rd.isoformat() if rd else None
+    x["amt"] = dividend_amount(x.get("text"))          # NSE's standard wording: certain
+    x["amt_text"] = None if x["amt"] is not None else amount_in(x.get("text"), face_value(x.get("symbol")) if x.get("symbol") else None)
+    x["rec"] = recommended(s)
+    x["rd_news"] = "record date" in s.lower()          # a record-date announcement (the research's 'record date announced')
+    return x
 
 
 def actions_now():
@@ -295,11 +375,14 @@ def collect(save=True, read_pdfs=True, folder=None):
 
 
 # ---------------------------------------------------------------- dividends from the news (used by engine.py)
-def dividends_from_news(items, is_trading, upto=None):
+def dividends_from_news(items, is_trading, upto=None, pending=None):
     """Dividends (one per stock and ex-date) whose record date and amount are known from the news items, as rows in the
     format of NSE's corporate-action list. Ex-date = record date, or the trading day before it if that is a holiday.
-    The amount comes from the same text, else the newest amount the company announced after its previous dividend's
-    ex-date (and within 200 days). upto: ignore items published after this datetime (tests of past days)."""
+    Amount: the one in the record-date text itself; else the newest amount the company declared after its previous
+    dividend's ex-date (within 200 days); else a final dividend the board recommended 3 weeks to 6 months before (paid after
+    the AGM; each recommendation pays one dividend); an amount announced after the record date fills it in then. NSE's own
+    short texts beat amounts read from letters. 'known' = when both the record date and the amount were public.
+    upto: ignore items published after this datetime (tests of past days)."""
     def ex_of(rd):
         while not is_trading(rd):
             rd -= timedelta(days=1)
@@ -311,40 +394,96 @@ def dividends_from_news(items, is_trading, upto=None):
     rows = []
     for s, xs in by_sym.items():
         xs = sorted(xs, key=lambda x: datetime.strptime(x["t"], "%d-%b-%Y %H:%M:%S"))
-        amounts, divs, seen_ex = [], {}, set()
+        declared, recs, divs, seen_ex = [], [], {}, set()     # declared: (time, amount, strong); recs: [time, amount, used, strong]
+
+        def rec_fits(ta, X):                           # a recommended final dividend is paid after the AGM: 3 weeks to 6 months on
+            return 21 <= (X - ta.date()).days <= 180
+
+        def earlier_amount(X, t, strong_only):
+            prev = max((e for e in seen_ex if e < X), default=None)
+            ok = [(ta, a) for ta, a, st in declared if (prev is None or ta.date() > prev) and ta >= t - timedelta(days=200)
+                  and (st or not strong_only)]
+            if ok:
+                return ok[-1]
+            fit = [r for r in recs if not r[2] and rec_fits(r[0], X) and (r[3] or not strong_only)]
+            return (fit[-1][0], fit[-1][1]) if fit else None
+
+        def settle(X, d):                              # a recommended amount that paid this dividend pays no other
+            for r in recs:
+                if not r[2] and r[1] == d["amt"] and rec_fits(r[0], X) and r[0] <= max(d["t_rd"], d["t_amt"]):
+                    r[2] = True
+
         for x in xs:
             t = datetime.strptime(x["t"], "%d-%b-%Y %H:%M:%S")
             if upto is not None and t > upto:
                 break
             rd = date.fromisoformat(x["rd"]) if x.get("rd") else None
-            if rd is None and x.get("pdf_rd"):          # a date read from a letter: only a plausible record date (5-60 days ahead)
+            if rd is None and x.get("pdf_rd"):          # a date read from a letter: only a plausible record date (2-60 days ahead)
                 p = date.fromisoformat(x["pdf_rd"])
-                rd = p if t.date() + timedelta(days=5) <= p <= t.date() + timedelta(days=60) else None
-            am = x.get("amt") if x.get("amt") is not None else x.get("pdf_amt")
+                rd = p if t.date() + timedelta(days=2) <= p <= t.date() + timedelta(days=60) else None
+            strong = x.get("amt") is not None                # NSE's standard wording beats any other amount in a text or letter
+            am = x.get("amt") if strong else x.get("amt_text") if x.get("amt_text") is not None else x.get("pdf_amt")
+            rec = bool(x.get("rec") or (not strong and x.get("pdf_rec")))
             if rd is not None and rd < t.date():
                 continue                                   # a past record date: news about an old dividend
             if rd is not None:
                 X = ex_of(rd)
                 seen_ex.add(X)
-                d = divs.setdefault(X, dict(t_rd=t, amt=None, t_amt=None))
-                if am is not None:
-                    d.update(amt=am, t_amt=t)
-                elif d["amt"] is None:
-                    prev = max((e for e in seen_ex if e < X), default=None)
-                    ok = [(ta, a) for ta, a in amounts if (prev is None or ta.date() > prev) and ta >= t - timedelta(days=200)]
-                    if ok:
-                        d.update(amt=ok[-1][1], t_amt=ok[-1][0])
+                d = divs.setdefault(X, dict(t_rd=t, amt=None, t_amt=None, strong=False))
+                if am is not None and strong:
+                    if d["amt"] != am:
+                        d.update(amt=am, t_amt=t, strong=True)       # a repeat of the same amount keeps the first time
+                elif not d["strong"]:
+                    e = earlier_amount(X, t, strong_only=True)
+                    if e:
+                        d.update(amt=e[1], t_amt=e[0], strong=True)
+                    elif d["amt"] is None:
+                        e = (t, am) if am is not None else earlier_amount(X, t, strong_only=False)
+                        if e:
+                            d.update(amt=e[1], t_amt=e[0])
+                if d["amt"] is not None:
+                    settle(X, d)
             elif am is not None:
-                amounts.append((t, am))
-                for X, d in divs.items():                 # an amount announced after the record date
-                    if d["amt"] is None and X >= t.date():
-                        d.update(amt=am, t_amt=t)
+                if rec:
+                    if not any(not r[2] and r[1] == am for r in recs):   # a letter repeating the recommendation adds nothing
+                        recs.append([t, am, False, strong])
+                else:
+                    declared.append((t, am, strong))
+                open_ = [(d["t_rd"], X) for X, d in divs.items()          # an amount announced after the record date: it belongs to
+                         if X >= t.date() and (d["amt"] is None or (strong and not d["strong"])) and (not rec or rec_fits(t, X))]
+                if open_:                                                 # the most recently announced record date still open
+                    X = max(open_)[1]
+                    divs[X].update(amt=am, t_amt=t, strong=strong)
+                    settle(X, divs[X])
         for X, d in divs.items():
+            if not d["amt"] and pending is not None:
+                pending.append((s, X))                    # record date known, amount not (yet)
             if d["amt"]:
                 known = max(d["t_rd"], d["t_amt"])
                 rows.append(dict(symbol=s, series="EQ", subject=f"Dividend - Rs {d['amt']:g} Per Share", exDate=X.strftime("%d-%b-%Y"),
                                  recDate="", comp="", source=f"NSE news feed {known:%d %b %H:%M}", known=known.strftime("%d-%b-%Y %H:%M:%S")))
     return rows
+
+
+def other_actions_from_news(items, is_trading):
+    """Bonus issues, splits, rights and schemes from NSE's record-date texts ('Record date for the purpose of Bonus is
+    21-Aug-2026'), as corporate-action rows, so the rule 'no bonus/split/rights nearby' still works while NSE's website
+    refuses (a dividend recommended before a bonus or split is cut per share afterwards)."""
+    out, seen = [], set()
+    for x in items:
+        m = re.search(r"record date for the purpose of (.{0,90}?) is (\d{1,2}-[A-Za-z]{3}-\d{4})", clean(x.get("text")), re.I)
+        if not (m and x.get("symbol")) or not re.search(r"bonus|split|sub-?division|rights|consolidat|demerger|scheme|arrangement",
+                                                         m.group(1), re.I):
+            continue
+        X = datetime.strptime(m.group(2), "%d-%b-%Y").date()
+        while not is_trading(X):
+            X -= timedelta(days=1)
+        k = (x["symbol"], X)
+        if k not in seen:
+            seen.add(k)
+            out.append(dict(symbol=x["symbol"], series="EQ", subject=m.group(1).strip(), exDate=X.strftime("%d-%b-%Y"), recDate="", comp="",
+                            source=f"NSE news feed {x['t'][:17]}"))
+    return out
 
 
 def main():
