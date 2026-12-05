@@ -1176,5 +1176,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "HEROMOTOCO",
+"company": "Hero MotoCorp Limited",
+"t": "05-Dec-2026 23:50:46",
+"desc": "Copy of Newspaper Publication",
+"text": "Pursuant to Regulation 30 of the SEBI Listing Regulations,  please find enclosed herewith copies of the newspaper advertisement published to inform the shareholders about transfer of equity shares and unpaid dividends to the Investor Education and Protection Fund and to claim their unclaimed dividends",
+"file": "https://nsearchives.nseindia.in/corporate/HEROMOTO_05122026234904_StxintimationShareTransfertoIEPF.pdf",
+"rd": null,
+"amt": null,
+"key": "05-Dec-2026 23:50:46|Hero MotoCorp Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/HEROMOTO_05122026234904_StxintimationShareTransfertoIEPF.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
