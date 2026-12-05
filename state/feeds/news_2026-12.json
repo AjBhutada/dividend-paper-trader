@@ -1106,5 +1106,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "DPSCLTD",
+"company": "DPSC Limited",
+"t": "05-Dec-2026 15:30:18",
+"desc": "Copy of Newspaper Publication",
+"text": "DPSC Limited has informed the Exchange about Copy of Newspaper Publication-Newspaper Advertisement of Notice of 106th Annual General Meeting, Record Date and                        e-voting information",
+"file": "https://nsearchives.nseindia.in/corporate/DPSCLTD_05122026152956_NewspaperAdvertisementofNoticeof106thAGM05122026.pdf",
+"rd": null,
+"amt": null,
+"key": "05-Dec-2026 15:30:18|DPSC Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/DPSCLTD_05122026152956_NewspaperAdvertisementofNoticeof106thAGM05122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "DPSCLTD",
+"company": "DPSC Limited",
+"t": "05-Dec-2026 15:28:36",
+"desc": "Corporate Insolvency Resolution Process",
+"text": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Newspaper Advertisement of Notice of 106th Annual General Meeting, Record Date and                        e-voting information",
+"file": "https://nsearchives.nseindia.in/corporate/DPSCLTD_05122026152812_NewspaperAdvertisementofNoticeof106thAGM05122026.pdf",
+"rd": null,
+"amt": null,
+"key": "05-Dec-2026 15:28:36|DPSC Limited|Corporate Insolvency Resolution Process|https://nsearchives.nseindia.in/corporate/DPSCLTD_05122026152812_NewspaperAdvertisementofNoticeof106thAGM05122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
