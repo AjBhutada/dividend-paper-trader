@@ -1078,5 +1078,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "MUTHOOTFIN",
+"company": "Muthoot Finance Limited",
+"t": "05-Dec-2026 10:06:48",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/MUTHOOTFIN_05122026100632_SEC_MFL_NSE_2026_6819.pdf",
+"rd": null,
+"amt": null,
+"key": "05-Dec-2026 10:06:48|Muthoot Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/MUTHOOTFIN_05122026100632_SEC_MFL_NSE_2026_6819.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
