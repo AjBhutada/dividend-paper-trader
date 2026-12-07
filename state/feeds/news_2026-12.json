@@ -1252,5 +1252,61 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "PIRAMALFIN",
+"company": "Piramal Finance Limited",
+"t": "07-Dec-2026 14:55:11",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_07122026144644_PFL_SE_Intimation_Reg_60_Jan_2027_sd.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 14:55:11|Piramal Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_07122026144644_PFL_SE_Intimation_Reg_60_Jan_2027_sd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "PIRAMALFIN",
+"company": "Piramal Finance Limited",
+"t": "07-Dec-2026 14:55:10",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_07122026144644_PFL_SE_Intimation_Reg_60_Jan_2027_sd.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 14:55:10|Piramal Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_07122026144644_PFL_SE_Intimation_Reg_60_Jan_2027_sd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "PIRAMALFIN",
+"company": "Piramal Finance Limited",
+"t": "07-Dec-2026 14:55:10",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_07122026144644_PFL_SE_Intimation_Reg_60_Jan_2027_sd.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 14:55:10|Piramal Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_07122026144644_PFL_SE_Intimation_Reg_60_Jan_2027_sd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "PIRAMALFIN",
+"company": "Piramal Finance Limited",
+"t": "07-Dec-2026 14:55:09",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_07122026144644_PFL_SE_Intimation_Reg_60_Jan_2027_sd.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 14:55:09|Piramal Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_07122026144644_PFL_SE_Intimation_Reg_60_Jan_2027_sd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
