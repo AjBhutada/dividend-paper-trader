@@ -1703,5 +1703,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "BLUESTARCO",
+"company": "Blue Star Limited",
+"t": "07-Dec-2026 17:29:57",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/BLUESTARCO_07122026172945_3RecorddateDec-26.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 17:29:57|Blue Star Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/BLUESTARCO_07122026172945_3RecorddateDec-26.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "BLUESTARCO",
+"company": "Blue Star Limited",
+"t": "07-Dec-2026 17:29:56",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/BLUESTARCO_07122026172945_3RecorddateDec-26.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 17:29:56|Blue Star Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/BLUESTARCO_07122026172945_3RecorddateDec-26.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "BLUESTARCO",
+"company": "Blue Star Limited",
+"t": "07-Dec-2026 17:29:56",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/BLUESTARCO_07122026172945_3RecorddateDec-26.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 17:29:56|Blue Star Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/BLUESTARCO_07122026172945_3RecorddateDec-26.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
