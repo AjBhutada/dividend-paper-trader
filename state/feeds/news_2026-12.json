@@ -1193,5 +1193,33 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Master Capital Services Limited",
+"t": "07-Dec-2026 11:06:24",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/MCSLDEBT_07122026110600_REG_60.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 11:06:24|Master Capital Services Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/MCSLDEBT_07122026110600_REG_60.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Master Capital Services Limited",
+"t": "07-Dec-2026 11:06:23",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/MCSLDEBT_07122026110600_REG_60.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 11:06:23|Master Capital Services Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/MCSLDEBT_07122026110600_REG_60.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
