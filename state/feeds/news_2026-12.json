@@ -2151,5 +2151,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Owais Metal And Mineral Processing Limited",
+"t": "07-Dec-2026 23:09:47",
+"desc": "Record Date",
+"text": "Owais Metal And Mineral Processing Limited has informed the Exchange that Record date for the purpose of MT  is 23-Dec-2026 for the purpose of AGM",
+"file": "https://nsearchives.nseindia.in/corporate/OWAIS_07122026225004_Record_S.pdf",
+"rd": null,
+"amt": null,
+"key": "07-Dec-2026 23:09:47|Owais Metal And Mineral Processing Limited|Record Date|https://nsearchives.nseindia.in/corporate/OWAIS_07122026225004_Record_S.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
