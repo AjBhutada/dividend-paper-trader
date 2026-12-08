@@ -2165,5 +2165,61 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "LODHA",
+"company": "Lodha Developers Limited",
+"t": "08-Dec-2026 11:48:02",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/LODHA_08122026114708_LODHA_Intimation_of_Record_Date_Dec_2026.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 11:48:02|Lodha Developers Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/LODHA_08122026114708_LODHA_Intimation_of_Record_Date_Dec_2026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "SHRIPISTON",
+"company": "SPR Auto Technologies Limited",
+"t": "08-Dec-2026 11:44:02",
+"desc": "Updates",
+"text": "SPR Auto Technologies Limited has informed the Exchange regarding 'Intimation of Record Date - NCDs'.",
+"file": "https://nsearchives.nseindia.in/corporate/SHRIPISTON_08122026114339_IntimationRecordDateDEC2026F.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 11:44:02|SPR Auto Technologies Limited|Updates|https://nsearchives.nseindia.in/corporate/SHRIPISTON_08122026114339_IntimationRecordDateDEC2026F.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "SHRIPISTON",
+"company": "SPR Auto Technologies Limited",
+"t": "08-Dec-2026 11:41:29",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/SHRIPISTON_08122026113953_IntimationRecordDateDEC2026F.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 11:41:29|SPR Auto Technologies Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/SHRIPISTON_08122026113953_IntimationRecordDateDEC2026F.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "SHRIPISTON",
+"company": "SPR Auto Technologies Limited",
+"t": "08-Dec-2026 11:41:28",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/SHRIPISTON_08122026113953_IntimationRecordDateDEC2026F.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 11:41:28|SPR Auto Technologies Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/SHRIPISTON_08122026113953_IntimationRecordDateDEC2026F.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
