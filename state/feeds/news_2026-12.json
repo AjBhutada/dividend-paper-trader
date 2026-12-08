@@ -2252,5 +2252,19 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Rajasthan Rajya Vidyut Prasaran Nigam Limited",
+"t": "08-Dec-2026 13:23:55",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/RRVPNL_08122026132238_Record_Date_DDB_400_Crs_Jan_2027.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 13:23:55|Rajasthan Rajya Vidyut Prasaran Nigam Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/RRVPNL_08122026132238_Record_Date_DDB_400_Crs_Jan_2027.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
