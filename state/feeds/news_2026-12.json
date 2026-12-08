@@ -2518,5 +2518,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Usha Financial Services Limited",
+"t": "08-Dec-2026 19:37:48",
+"desc": "Record Date",
+"text": "Usha Financial Services Limited has informed the Exchange that Record date for the purpose of Bonus  is 12-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/USHAFIN_08122026191018_USHAFIN_Intimation_for_Record_Date_08122026.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 19:37:48|Usha Financial Services Limited|Record Date|https://nsearchives.nseindia.in/corporate/USHAFIN_08122026191018_USHAFIN_Intimation_for_Record_Date_08122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
