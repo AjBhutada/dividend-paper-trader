@@ -44,5 +44,13 @@ jobs:
           open=$(gh issue list --state open --search "in:title Paper bot: news feed" --json number -q length)
           if [ "$open" = "0" ]; then
             gh issue create --title "Paper bot: news feed not saved ($(TZ=Asia/Kolkata date +'%d %b %H:%M'))" \
-              --body "@AjBhutada saving NSE's news feed failed. The next run (every 30 minutes) tries again; if it keeps failing, new dividends can be missed. Close this issue once it works again (no new issue is opened while this one is open). Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+              --body "@AjBhutada saving NSE's news feed failed (NSE was asked 3 times). The next run (every 30 minutes) tries again and closes this issue by itself once it works; if it keeps failing, new dividends can be missed. Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           fi
+      - name: Close the problem issue once saving works again
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --state open --search "in:title Paper bot: news feed" --json number -q '.[].number'); do
+            gh issue close "$n" --comment "Working again: NSE's news feed was read and saved at $(TZ=Asia/Kolkata date +'%d %b %H:%M') India time. Closed automatically. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          done

@@ -38,17 +38,24 @@ UA = "dividend-paper-trader RSS reader"     # a plain name (NSE's server does no
 PDF_MAX_BYTES = 15_000_000
 
 
-def get(url, tries=3):
+def get(url, tries=3, retry_403=False):
+    """Download url (same plain request each time). retry_403: the two feeds are asked again after 20 s and 60 s when NSE's
+    server refuses with 403 - it did so once on 8 Dec 2026 6:58 am and answered normally again minutes later. Letters are
+    not retried on 403, so a refused letter costs no waiting."""
     for k in range(tries):
+        wait = 3 + 5 * k
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60).read()
         except urllib.error.HTTPError as e:
-            if e.code in (403, 404) or k == tries - 1:
+            if k == tries - 1 or e.code == 404 or (e.code == 403 and not retry_403):
                 raise
+            if e.code == 403:
+                wait = 20 + 40 * k
+            print(f"{url.rsplit('/', 1)[-1]}: HTTP {e.code}, asking again in {wait} s")
         except Exception:
             if k == tries - 1:
                 raise
-        time.sleep(3 + 5 * k)
+        time.sleep(wait)
 
 
 # ---------------------------------------------------------------- reading NSE's short texts
@@ -278,7 +285,7 @@ def news_now(read_pdfs=True, known=None):
     """Dividend-related items of today's announcement feed, each with its symbol, time, NSE's short text and the record
     date / amount read from it (and from the PDF letter when the text has no amount). `known`: keys already saved
     (their PDFs are not read again)."""
-    xml = get(NEWS_URL).decode("utf-8", "replace")
+    xml = get(NEWS_URL, retry_403=True).decode("utf-8", "replace")
     out = []
     for it in rss_items(xml):
         d = it["description"]
@@ -316,7 +323,7 @@ def enrich(x):
 
 def actions_now():
     """Items of the corporate-action feed (no symbol in the feed: matched by company name)."""
-    xml = get(ACTIONS_URL).decode("utf-8", "replace")
+    xml = get(ACTIONS_URL, retry_403=True).decode("utf-8", "replace")
     out = []
     for it in rss_items(xml):
         m = re.match(r"(.*?)\s*-\s*Ex-Date:\s*(\d{1,2}-[A-Za-z]{3}-\d{4})", it["title"])
