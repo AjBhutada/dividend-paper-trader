@@ -2294,5 +2294,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "National Housing Bank",
+"t": "08-Dec-2026 15:01:44",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/nhb_08122026150133_SNHB_3rd_FL26120810340.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 15:01:44|National Housing Bank|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/nhb_08122026150133_SNHB_3rd_FL26120810340.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
