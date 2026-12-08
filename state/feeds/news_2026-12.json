@@ -2235,5 +2235,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "GULPOLY",
+"company": "Gulshan Polyols Limited",
+"t": "08-Dec-2026 13:00:39",
+"desc": "Copy of Newspaper Publication",
+"text": "Gulshan Polyols Limited has informed the Exchange about the Copy of  Newspaper Publication , regarding the transfer of Equity shares of the Company and the Unclaimed Interim Dividend for FY 2019-20 to IEPF.",
+"file": "https://nsearchives.nseindia.in/corporate/GULPOLY_08122026130008_Intimation.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 13:00:39|Gulshan Polyols Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/GULPOLY_08122026130008_Intimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
