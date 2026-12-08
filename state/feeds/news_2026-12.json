@@ -2336,5 +2336,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Oriental InfraTrust",
+"t": "08-Dec-2026 16:23:04",
+"desc": "Updates",
+"text": "Oriental InfraTrust has informed the Exchange regarding 'Intimation of record date in terms of Regulation 60(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+"file": "https://nsearchives.nseindia.in/corporate/OSEINTRUST_08122026162256_Intimation_for_Record_Date1.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 16:23:04|Oriental InfraTrust|Updates|https://nsearchives.nseindia.in/corporate/OSEINTRUST_08122026162256_Intimation_for_Record_Date1.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "BIRLAMONEY",
+"company": "Aditya Birla Money Limited",
+"t": "08-Dec-2026 16:02:15",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/BIRLAMONEY_08122026155936_NSE_Intimation_of_Record_Date_INE865C14RL8_08122026_Sgd.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 16:02:15|Aditya Birla Money Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/BIRLAMONEY_08122026155936_NSE_Intimation_of_Record_Date_INE865C14RL8_08122026_Sgd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
