@@ -2221,5 +2221,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "DOLATALGO",
+"company": "Dolat Algotech Limited",
+"t": "08-Dec-2026 12:06:17",
+"desc": "General Updates",
+"text": "Dolat Algotech Limited has informed the Exchange about record date for redemption of Commercial paper listed on BSE",
+"file": "https://nsearchives.nseindia.in/corporate/DOLATALGO_08122026120554_08-12-2026-CP_Record_dt_intm-signed.pdf",
+"rd": null,
+"amt": null,
+"key": "08-Dec-2026 12:06:17|Dolat Algotech Limited|General Updates|https://nsearchives.nseindia.in/corporate/DOLATALGO_08122026120554_08-12-2026-CP_Record_dt_intm-signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
