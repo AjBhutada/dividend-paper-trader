@@ -2821,5 +2821,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "INDIANB",
+"company": "Indian Bank",
+"t": "09-Dec-2026 17:00:57",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/INDIANB_09122026165848_SE_redemption_RECORD_DATEintimation.pdf",
+"rd": null,
+"amt": null,
+"key": "09-Dec-2026 17:00:57|Indian Bank|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/INDIANB_09122026165848_SE_redemption_RECORD_DATEintimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
