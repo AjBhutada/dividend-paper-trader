@@ -2731,5 +2731,53 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "INDHOTEL",
+"company": "The Indian Hotels Company Limited",
+"t": "09-Dec-2026 15:23:03",
+"desc": "Updates",
+"text": "The Indian Hotels Company Limited has informed the Exchange regarding Specimen copy of the Intimation letter sent to the shareholders of the Company to claim their unclaimed dividend(s).",
+"file": "https://nsearchives.nseindia.in/corporate/harshmalik_09122026152207_IHCL_BSE_NSE_DIVIDEND_REMINDER_2026.pdf",
+"rd": null,
+"amt": null,
+"key": "09-Dec-2026 15:23:03|The Indian Hotels Company Limited|Updates|https://nsearchives.nseindia.in/corporate/harshmalik_09122026152207_IHCL_BSE_NSE_DIVIDEND_REMINDER_2026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
+},
+{
+"symbol": "OSWALAGRO",
+"company": "Oswal Agro Mills Limited",
+"t": "09-Dec-2026 15:20:48",
+"desc": "Updates",
+"text": "Oswal Agro Mills Limited has informed the Exchange regarding 'Intimation regarding the successful credit of interim dividend to eligible shareholders for the Financial Year 2026 2027 and communication to shareholders with pending KYC updates'.",
+"file": "https://nsearchives.nseindia.in/corporate/OSWALAGRO_09122026151922_Intimation_Dividend_Credit_intimation_Signed.pdf",
+"rd": null,
+"amt": null,
+"key": "09-Dec-2026 15:20:48|Oswal Agro Mills Limited|Updates|https://nsearchives.nseindia.in/corporate/OSWALAGRO_09122026151922_Intimation_Dividend_Credit_intimation_Signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": 1.0,
+"pdf_rec": false
+},
+{
+"symbol": "PIRAMALFIN",
+"company": "Piramal Finance Limited",
+"t": "09-Dec-2026 15:01:46",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_09122026145956_PFL_SE_Intimation_Record_Date_CP_Jan2027.pdf",
+"rd": null,
+"amt": null,
+"key": "09-Dec-2026 15:01:46|Piramal Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PiramalFin_09122026145956_PFL_SE_Intimation_Record_Date_CP_Jan2027.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
