@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-09",
+ "made_at": "2026-12-09 09:05",
+ "buys": [],
+ "signals": [
+  {
+   "symbol": "PATANJALI",
+   "ex_date": "2026-12-11",
+   "last_cum_day": "2026-12-10",
+   "dividend": 1.25,
+   "buy_day": "2026-11-27",
+   "status": "skip",
+   "reason": "market cap Rs 46,836 cr, outside 500-8,000 cr; dividend 0.291% is below 0.5%",
+   "dividend_pct": 0.29,
+   "mcap_cr": 46836,
+   "range": "above 8,000 cr"
+  }
+ ]
+}
