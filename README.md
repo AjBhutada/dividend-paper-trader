@@ -10,7 +10,7 @@ _Updated after the close on 09 Dec 2026. Paper money only: no real orders are pl
 | Equity now | ₹5,00,000 (+0.0%) |
 | Closed trades | 0 |
 | Yearly rate so far | shown after 3 months |
-| Nifty Smallcap 250 since start | +2.9% |
+| Nifty Smallcap 250 since start | +3.3% |
 | Open positions | 0 using ₹0 of margin |
 | Per-share limit this quarter | ₹50,000 (2026Q4) |
 | Backtest expectation | about +2.3% per trade on the position, about 60% winners |
@@ -32,8 +32,8 @@ _None yet._
 ## Skipped dividends and why
 | Stock | Ex-date | Dividend % | Mcap (₹ cr) | Why skipped |
 |---|---|---|---|---|
-| PATANJALI | 2026-12-11 | 0.29 | 46836 | market cap Rs 46,836 cr, outside 500-8,000 cr; dividend 0.291% is below 0.5% |
-| STEELCITY | 2026-12-09 | 1.21 | 125 | market cap Rs 125 cr, outside 500-8,000 cr; too little trading |
+| MLKFOOD | 2026-12-11 | 1.26 |  | market cap unknown (not in the NSE/AMFI share list); too little trading; record date announced too late |
+| PATANJALI | 2026-12-11 | 0.29 | 46836.0 | market cap Rs 46,836 cr, outside 500-8,000 cr; dividend 0.291% is below 0.5% |
 
 ## Rules in short
 - NSE EQ shares of ₹500–8,000 cr (₹500–2,500 cr first; ₹2,500–8,000 cr only when 20% of the account stays free afterwards) with a dividend of at least 0.5% of the price, at least ₹20 lakh traded a day, no circuit locks, no bonus/split nearby.
