@@ -2835,5 +2835,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "TATASTEEL",
+"company": "Tata Steel Limited",
+"t": "09-Dec-2026 17:32:21",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/NIDHIFADNAVIS_09122026173202_BSENSE.pdf",
+"rd": null,
+"amt": null,
+"key": "09-Dec-2026 17:32:21|Tata Steel Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/NIDHIFADNAVIS_09122026173202_BSENSE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
