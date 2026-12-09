@@ -43,5 +43,14 @@
 "subject": "BUY BACK",
 "recDate": "10-Dec-2026",
 "seen": "08-Dec-2026 12:12:05"
+},
+{
+"symbol": "MLKFOOD",
+"comp": "Milkfood Limited",
+"exDate": "11-Dec-2026",
+"series": "EQ",
+"subject": "INTERIM DIVIDEND - RS 1.25 PER SHARE",
+"recDate": "11-Dec-2026",
+"seen": "09-Dec-2026 06:12:05"
 }
 ]
