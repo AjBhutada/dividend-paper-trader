@@ -2700,5 +2700,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "UFO",
+"company": "UFO Moviez India Limited",
+"t": "09-Dec-2026 14:17:05",
+"desc": "Copy of Newspaper Publication",
+"text": "UFO Moviez India Limited has informed the Exchange about Newspaper Publication of Notice of Transfer of Unclaimed Dividend and Equity Shares of the Company to Investor Education and Protection Fund (IEPF)",
+"file": "https://nsearchives.nseindia.in/corporate/UFO_09122026141653_SEDiscNewspaperIEPFDec2026.pdf",
+"rd": null,
+"amt": null,
+"key": "09-Dec-2026 14:17:05|UFO Moviez India Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/UFO_09122026141653_SEDiscNewspaperIEPFDec2026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
