@@ -3283,5 +3283,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "UNOMINDA",
+"company": "UNO Minda Limited",
+"t": "10-Dec-2026 14:22:47",
+"desc": "Updates",
+"text": "UNO Minda Limited has informed the Exchange regarding 'Record dates for redemption of Commercial Papers''.'.",
+"file": "https://nsearchives.nseindia.in/corporate/MINDAIND1_10122026142122_Intimation1012026.pdf",
+"rd": null,
+"amt": null,
+"key": "10-Dec-2026 14:22:47|UNO Minda Limited|Updates|https://nsearchives.nseindia.in/corporate/MINDAIND1_10122026142122_Intimation1012026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "UNOMINDA",
+"company": "UNO Minda Limited",
+"t": "10-Dec-2026 14:22:47",
+"desc": "Updates",
+"text": "UNO Minda Limited has informed the Exchange regarding 'Record dates for redemption of Commercial Papers''.'.",
+"file": "https://nsearchives.nseindia.in/corporate/MINDAIND1_10122026142209_Intimation1012026.pdf",
+"rd": null,
+"amt": null,
+"key": "10-Dec-2026 14:22:47|UNO Minda Limited|Updates|https://nsearchives.nseindia.in/corporate/MINDAIND1_10122026142209_Intimation1012026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
