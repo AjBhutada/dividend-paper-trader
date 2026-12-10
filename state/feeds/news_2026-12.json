@@ -3429,5 +3429,19 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "BALKRISIND",
+"company": "Balkrishna Industries Limited",
+"t": "10-Dec-2026 18:25:11",
+"desc": "Updates",
+"text": "Balkrishna Industries Limited has informed the Exchange regarding 'The  Record Date  for the Redemption of Commercial paper of Rs.200 Crores is 23-12-2026'.",
+"file": "https://nsearchives.nseindia.in/corporate/BALKRISIND_10122026182441_Record_date_letter.pdf",
+"rd": null,
+"amt": null,
+"key": "10-Dec-2026 18:25:11|Balkrishna Industries Limited|Updates|https://nsearchives.nseindia.in/corporate/BALKRISIND_10122026182441_Record_date_letter.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
