@@ -3395,5 +3395,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "KIRLOSBROS",
+"company": "Kirloskar Brothers Limited",
+"t": "10-Dec-2026 15:18:36",
+"desc": "Updates",
+"text": "Kirloskar Brothers Limited has informed the Exchange regarding 'Please find enclosed herewith a copy of publication pertaining to transfer of shares and unpaid interim dividend to IEPF'.",
+"file": "https://nsearchives.nseindia.in/corporate/KIRLOSBROS_10122026151731_20261210_NewspaperPublication_IEPF_Transfer_signed.pdf",
+"rd": null,
+"amt": null,
+"key": "10-Dec-2026 15:18:36|Kirloskar Brothers Limited|Updates|https://nsearchives.nseindia.in/corporate/KIRLOSBROS_10122026151731_20261210_NewspaperPublication_IEPF_Transfer_signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
