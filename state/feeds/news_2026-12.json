@@ -3412,5 +3412,22 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "BALAJITELE",
+"company": "Balaji Telefilms Limited",
+"t": "10-Dec-2026 17:15:51",
+"desc": "General Updates",
+"text": "Balaji Telefilms Limited has informed the Exchange regarding dispatch of reminder letter to those shareholders whose dividend remains unpaid/ unclaimed for seven or more consecutive years and whose shares are liable to be transferred to the IEPF authority as per Section 124(6) of the Companies Act, 2013 and IEPF Rules",
+"file": "https://nsearchives.nseindia.in/corporate/BALAJITELE_10122026171540_ReminderletterIEPF.pdf",
+"rd": null,
+"amt": null,
+"key": "10-Dec-2026 17:15:51|Balaji Telefilms Limited|General Updates|https://nsearchives.nseindia.in/corporate/BALAJITELE_10122026171540_ReminderletterIEPF.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
