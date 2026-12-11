@@ -3625,5 +3625,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "TORNTPOWER",
+"company": "Torrent Power Limited",
+"t": "11-Dec-2026 13:21:51",
+"desc": "Copy of Newspaper Publication",
+"text": "Torrent Power Limited has informed the Exchange about Copy of Newspaper Publication intimating to the Members in respect of Equity Shares of the Company liable to transfer to Demat Account of Investor Education and Protection Fund ( IEPF ) Authority, on which Dividend amounts have remained unclaimed for seven consecutive years or more",
+"file": "https://nsearchives.nseindia.in/corporate/TORNTPOWER_11122026132137_IEPF_Ad_11_12_2026.pdf",
+"rd": null,
+"amt": null,
+"key": "11-Dec-2026 13:21:51|Torrent Power Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/TORNTPOWER_11122026132137_IEPF_Ad_11_12_2026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
