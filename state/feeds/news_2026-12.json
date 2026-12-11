@@ -3569,5 +3569,61 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "TORNTPHARM",
+"company": "Torrent Pharmaceuticals Limited",
+"t": "11-Dec-2026 11:24:03",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/TORNTPHARM_11122026112337_NSE.pdf",
+"rd": null,
+"amt": null,
+"key": "11-Dec-2026 11:24:03|Torrent Pharmaceuticals Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/TORNTPHARM_11122026112337_NSE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "TORNTPHARM",
+"company": "Torrent Pharmaceuticals Limited",
+"t": "11-Dec-2026 11:24:01",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/TORNTPHARM_11122026112337_NSE.pdf",
+"rd": null,
+"amt": null,
+"key": "11-Dec-2026 11:24:01|Torrent Pharmaceuticals Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/TORNTPHARM_11122026112337_NSE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "TORNTPHARM",
+"company": "Torrent Pharmaceuticals Limited",
+"t": "11-Dec-2026 11:24:01",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/TORNTPHARM_11122026112337_NSE.pdf",
+"rd": null,
+"amt": null,
+"key": "11-Dec-2026 11:24:01|Torrent Pharmaceuticals Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/TORNTPHARM_11122026112337_NSE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "TORNTPHARM",
+"company": "Torrent Pharmaceuticals Limited",
+"t": "11-Dec-2026 11:24:00",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/TORNTPHARM_11122026112337_NSE.pdf",
+"rd": null,
+"amt": null,
+"key": "11-Dec-2026 11:24:00|Torrent Pharmaceuticals Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/TORNTPHARM_11122026112337_NSE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
