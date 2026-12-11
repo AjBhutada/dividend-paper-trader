@@ -3838,5 +3838,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "IFL Finance Limited",
+"t": "11-Dec-2026 15:24:57",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/IFLFINANCE2015_11122026152258_Record_Date.pdf",
+"rd": null,
+"amt": null,
+"key": "11-Dec-2026 15:24:57|IFL Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/IFLFINANCE2015_11122026152258_Record_Date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "IFL Finance Limited",
+"t": "11-Dec-2026 15:07:00",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/IFLFINANCE2015_11122026150641_Record_Date.pdf",
+"rd": null,
+"amt": null,
+"key": "11-Dec-2026 15:07:00|IFL Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/IFLFINANCE2015_11122026150641_Record_Date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "IFL Finance Limited",
+"t": "11-Dec-2026 14:58:04",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/IFLFINANCE2015_11122026145711_Record_Date.pdf",
+"rd": null,
+"amt": null,
+"key": "11-Dec-2026 14:58:04|IFL Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/IFLFINANCE2015_11122026145711_Record_Date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
