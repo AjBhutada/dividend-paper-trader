@@ -6123,5 +6123,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "ENRIN",
+"company": "Siemens Energy India Limited",
+"t": "14-Dec-2026 20:08:21",
+"desc": "Updates",
+"text": "Siemens Energy India Limited has informed the Exchange regarding \"Communication in respect of TDS on dividend for FY 2025-26\"",
+"file": "https://nsearchives.nseindia.in/corporate/ENRIN3_14122026200430_SEDisclosureTDSCommunication14122026.pdf",
+"rd": null,
+"amt": null,
+"key": "14-Dec-2026 20:08:21|Siemens Energy India Limited|Updates|https://nsearchives.nseindia.in/corporate/ENRIN3_14122026200430_SEDisclosureTDSCommunication14122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": 12.0,
+"pdf_rec": false
 }
 ]
