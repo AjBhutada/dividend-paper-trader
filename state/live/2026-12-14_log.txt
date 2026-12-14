@@ -1,0 +1,34 @@
+NSE archive bundle for 2026-12-14 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR141226.zip)
+NSE archive bundle for 2026-12-11 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR111226.zip)
+NSE archive bundle for 2026-12-10 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR101226.zip)
+NSE archive bundle for 2026-12-09 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR091226.zip)
+NSE archive bundle for 2026-12-08 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR081226.zip)
+NSE's news feed not readable just now (HTTPError: HTTP Error 403: Forbidden); using the saved copies
+NSE archive announcements for 2026-12-04 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR041226.zip)
+NSE archive announcements for 2026-12-07 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR071226.zip)
+NSE archive announcements for 2026-12-08 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR081226.zip)
+NSE archive announcements for 2026-12-09 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR091226.zip)
+NSE archive announcements for 2026-12-10 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR101226.zip)
+NSE archive announcements for 2026-12-11 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR111226.zip)
+NSE archive announcements for 2026-12-14 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR141226.zip)
+corporate actions: NSE's website refused; using the list saved on 2026-12-14 + 32 dividends from NSE's news feeds + 1 record dates from NSE's archive
+PLAN 2026-12-14: 0 to buy, 0 open position(s), 0 dividends checked
+ALERT NSE's website (moved to nseindia.in) has refused automated downloads since 2026-12-14, so the bot is using the dividend list saved on 2026-12-14, 32 dividends from NSE's news feeds and 1 record dates from NSE's archive. Prices, sales and stop-losses are not affected. New dividends come from NSE's official news feeds and the companies' letters (saved every 30 minutes by feeds.yml): tested on Sep-Nov 2026, all 81 qualifying dividends were found with the right amount, 75 on the research's buy day and 6 a few days later (their amount was not yet announced on that day). Next reminder in 7 days if it continues.
+08:32 morning: nothing to buy yet; looking at the news again at 9:05
+NSE archive bundle for 2026-12-14 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR141226.zip)
+NSE archive bundle for 2026-12-11 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR111226.zip)
+NSE archive bundle for 2026-12-10 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR101226.zip)
+NSE archive bundle for 2026-12-09 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR091226.zip)
+NSE archive bundle for 2026-12-08 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR081226.zip)
+NSE's news feed not readable just now (HTTPError: HTTP Error 403: Forbidden); using the saved copies
+NSE archive announcements for 2026-12-04 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR041226.zip)
+NSE archive announcements for 2026-12-07 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR071226.zip)
+NSE archive announcements for 2026-12-08 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR081226.zip)
+NSE archive announcements for 2026-12-09 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR091226.zip)
+NSE archive announcements for 2026-12-10 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR101226.zip)
+NSE archive announcements for 2026-12-11 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR111226.zip)
+NSE archive announcements for 2026-12-14 not readable (RuntimeError: could not download https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR141226.zip)
+corporate actions: NSE's website refused; using the list saved on 2026-12-14 + 32 dividends from NSE's news feeds + 1 record dates from NSE's archive
+PLAN 2026-12-14: 0 to buy, 0 open position(s), 0 dividends checked
+09:11 planned again at 9:05 with the newest announcements
+09:11 morning: nothing needs the live feed in this part of the day.
