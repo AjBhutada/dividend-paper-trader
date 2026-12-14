@@ -6140,5 +6140,19 @@
 "pdf_rd": null,
 "pdf_amt": 12.0,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Exim Routes Limited",
+"t": "14-Dec-2026 23:36:57",
+"desc": "Board Meeting Intimation",
+"text": "EXIM ROUTES LIMITED has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to consider Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_26528_WebXMLFile_20261214_233656128.xml",
+"rd": null,
+"amt": null,
+"key": "14-Dec-2026 23:36:57|Exim Routes Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_26528_WebXMLFile_20261214_233656128.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
