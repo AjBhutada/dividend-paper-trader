@@ -6608,5 +6608,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Ultra Wiring Connectivity System Limited",
+"t": "15-Dec-2026 20:39:46",
+"desc": "Record Date",
+"text": "Ultra Wiring Connectivity System Limited has informed the Exchange that Record date for the purpose of OT  is 15-Jan-2027.",
+"file": "https://nsearchives.nseindia.in/corporate/UWCSL_15122026203252_book_closure.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 20:39:46|Ultra Wiring Connectivity System Limited|Record Date|https://nsearchives.nseindia.in/corporate/UWCSL_15122026203252_book_closure.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
