@@ -6384,5 +6384,19 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Alphagrep Securities Private Limited",
+"t": "15-Dec-2026 14:16:43",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/90059_ags_15122026141559_Record_Date_Intimation.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 14:16:43|Alphagrep Securities Private Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/90059_ags_15122026141559_Record_Date_Intimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
