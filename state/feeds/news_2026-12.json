@@ -6594,5 +6594,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "CENTEXT",
+"company": "Century Extrusions Limited",
+"t": "15-Dec-2026 19:08:06",
+"desc": "Record Date",
+"text": "Century Extrusions Limited has informed the Exchange that Record date for the purpose of Rights  is 21-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/CENTEXT_15122026190648_IntimationofRecorddate15122026.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 19:08:06|Century Extrusions Limited|Record Date|https://nsearchives.nseindia.in/corporate/CENTEXT_15122026190648_IntimationofRecorddate15122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
