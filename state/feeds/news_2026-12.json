@@ -6154,5 +6154,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": false
+},
+{
+"symbol": "HATSUN",
+"company": "Hatsun Agro Product Limited",
+"t": "15-Dec-2026 10:18:45",
+"desc": "Copy of Newspaper Publication",
+"text": "Hatsun Agro Product Limited has informed the Exchange about Copy of Newspaper Publication on Transfer of unclaimed dividend and shares to IEPF and Special window for transfer and dematerialisation of physical securities",
+"file": "https://nsearchives.nseindia.in/corporate/HATSUN_15122026101836_IEPFAdvSEIntsd.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 10:18:45|Hatsun Agro Product Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/HATSUN_15122026101836_IEPFAdvSEIntsd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
