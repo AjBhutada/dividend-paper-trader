@@ -6171,5 +6171,19 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "FEDERALBNK",
+"company": "The Federal Bank Limited",
+"t": "15-Dec-2026 10:37:30",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/FEDERALBNK_15122026103630_SE_Intimation_Record_Date-Call_option_2027_S.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 10:37:30|The Federal Bank Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/FEDERALBNK_15122026103630_SE_Intimation_Record_Date-Call_option_2027_S.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
