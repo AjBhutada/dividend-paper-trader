@@ -6468,5 +6468,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "CREDITACC",
+"company": "CREDITACCESS GRAMEEN LIMITED",
+"t": "15-Dec-2026 17:46:06",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/CREDITACC_15122026174549_RecordDate.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 17:46:06|CREDITACCESS GRAMEEN LIMITED|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/CREDITACC_15122026174549_RecordDate.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "CREDITACC",
+"company": "CREDITACCESS GRAMEEN LIMITED",
+"t": "15-Dec-2026 17:46:05",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/CREDITACC_15122026174549_RecordDate.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 17:46:05|CREDITACCESS GRAMEEN LIMITED|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/CREDITACC_15122026174549_RecordDate.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "CREDITACC",
+"company": "CREDITACCESS GRAMEEN LIMITED",
+"t": "15-Dec-2026 17:46:05",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/CREDITACC_15122026174549_RecordDate.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 17:46:05|CREDITACCESS GRAMEEN LIMITED|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/CREDITACC_15122026174549_RecordDate.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
