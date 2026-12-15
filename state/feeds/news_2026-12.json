@@ -6538,5 +6538,61 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "SMFG India Home Finance Company Limited",
+"t": "15-Dec-2026 18:47:43",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/SMFGHOME_15122026184714_SMHFC_Intimation_to_NSE_Record_date_upto_March_2027_signed.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 18:47:43|SMFG India Home Finance Company Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/SMFGHOME_15122026184714_SMHFC_Intimation_to_NSE_Record_date_upto_March_2027_signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "SMFG India Home Finance Company Limited",
+"t": "15-Dec-2026 18:47:43",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/SMFGHOME_15122026184714_SMHFC_Intimation_to_NSE_Record_date_upto_March_2027_signed.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 18:47:43|SMFG India Home Finance Company Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/SMFGHOME_15122026184714_SMHFC_Intimation_to_NSE_Record_date_upto_March_2027_signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "SMFG India Home Finance Company Limited",
+"t": "15-Dec-2026 18:47:42",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/SMFGHOME_15122026184714_SMHFC_Intimation_to_NSE_Record_date_upto_March_2027_signed.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 18:47:42|SMFG India Home Finance Company Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/SMFGHOME_15122026184714_SMHFC_Intimation_to_NSE_Record_date_upto_March_2027_signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "CAMLINFINE",
+"company": "Camlin Fine Sciences Limited",
+"t": "15-Dec-2026 18:43:49",
+"desc": "Record Date",
+"text": "Camlin Fine Sciences Limited has informed the Exchange that Record date for the purpose of Rights  is 19-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/CAMLINFINE_15122026184323_Outcome_of_SIAC_-_15122026.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 18:43:49|Camlin Fine Sciences Limited|Record Date|https://nsearchives.nseindia.in/corporate/CAMLINFINE_15122026184323_Outcome_of_SIAC_-_15122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
