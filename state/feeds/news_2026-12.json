@@ -6185,5 +6185,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Western Capital Advisors Private Limited",
+"t": "15-Dec-2026 11:24:49",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/WCAPLcompliance_15122026112428_Intimation_of_RD_Dec_2026__INE0A3007107.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 11:24:49|Western Capital Advisors Private Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/WCAPLcompliance_15122026112428_Intimation_of_RD_Dec_2026__INE0A3007107.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
