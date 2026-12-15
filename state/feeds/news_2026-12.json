@@ -6398,5 +6398,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "PNB",
+"company": "Punjab National Bank",
+"t": "15-Dec-2026 14:45:26",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/pnb2_15122026144304_Intimation_Record_Date_15122026_DS.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 14:45:26|Punjab National Bank|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/pnb2_15122026144304_Intimation_Record_Date_15122026_DS.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "PNB",
+"company": "Punjab National Bank",
+"t": "15-Dec-2026 14:45:25",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/pnb2_15122026144304_Intimation_Record_Date_15122026_DS.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 14:45:25|Punjab National Bank|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/pnb2_15122026144304_Intimation_Record_Date_15122026_DS.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
