@@ -6353,5 +6353,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "AEGISVOPAK",
+"company": "Aegis Vopak Terminals Limited",
+"t": "15-Dec-2026 12:43:37",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/AVTL_15122026124320_AVTL_SEIntimation_Fullredemp_Notice_Signed.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 12:43:37|Aegis Vopak Terminals Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/AVTL_15122026124320_AVTL_SEIntimation_Fullredemp_Notice_Signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
