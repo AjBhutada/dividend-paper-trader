@@ -6367,5 +6367,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "IRCTC",
+"company": "Indian Railway Catering And Tourism Corporation Limited",
+"t": "15-Dec-2026 13:19:31",
+"desc": "Copy of Newspaper Publication",
+"text": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about Newspaper Publication for Transfer of Unpaid Dividend/Equity Shares of the Company to the Investor Education and Protection Fund (IEPF).",
+"file": "https://nsearchives.nseindia.in/corporate/IRCTC_15122026131922_STXDisclosureReg30newspaper15122026.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 13:19:31|Indian Railway Catering And Tourism Corporation Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/IRCTC_15122026131922_STXDisclosureReg30newspaper15122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
