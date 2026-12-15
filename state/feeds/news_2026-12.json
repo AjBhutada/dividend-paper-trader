@@ -6510,5 +6510,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "India Residential Mortgage Trust 2025 02 Limited",
+"t": "15-Dec-2026 18:19:55",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/IRMT202502_15122026181941_Record_Date_intimation.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 18:19:55|India Residential Mortgage Trust 2025 02 Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/IRMT202502_15122026181941_Record_Date_intimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "India Residential Mortgage Trust 2025 01 Limited",
+"t": "15-Dec-2026 18:19:46",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/IRMT202501_15122026181940_Record_Date_intimation.pdf",
+"rd": null,
+"amt": null,
+"key": "15-Dec-2026 18:19:46|India Residential Mortgage Trust 2025 01 Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/IRMT202501_15122026181940_Record_Date_intimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
