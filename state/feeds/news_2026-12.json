@@ -7048,5 +7048,19 @@
 "pdf_rd": "2026-12-22",
 "pdf_amt": 5.0,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Dar Credit & Capital Limited",
+"t": "16-Dec-2026 13:29:39",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/DARCREDIT_16122026132927_REG_60.pdf",
+"rd": null,
+"amt": null,
+"key": "16-Dec-2026 13:29:39|Dar Credit & Capital Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/DARCREDIT_16122026132927_REG_60.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
