@@ -7362,5 +7362,19 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "JSWSTEEL",
+"company": "JSW Steel Limited",
+"t": "16-Dec-2026 19:51:14",
+"desc": "Record Date",
+"text": "JSW Steel Limited has informed the Exchange that Record date for the purpose of scheme of amalgamation is 29-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/DivyaMascarenhas_16122026194846_JSWSLRecordDateIntimation16December2026.pdf",
+"rd": null,
+"amt": null,
+"key": "16-Dec-2026 19:51:14|JSW Steel Limited|Record Date|https://nsearchives.nseindia.in/corporate/DivyaMascarenhas_16122026194846_JSWSLRecordDateIntimation16December2026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
