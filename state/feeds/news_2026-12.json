@@ -6622,5 +6622,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "SHUKRAMED",
+"company": "Shukra Medtech Limited",
+"t": "16-Dec-2026 11:09:27",
+"desc": "Board Meeting Intimation",
+"text": "Shukra Medtech Ltd has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider and approve Bonus/Increase in authorised capital/Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_28577_WebXMLFile_20261216_110926562.xml",
+"rd": null,
+"amt": null,
+"key": "16-Dec-2026 11:09:27|Shukra Medtech Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_28577_WebXMLFile_20261216_110926562.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
