@@ -7014,5 +7014,39 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "GAIL",
+"company": "GAIL (India) Limited",
+"t": "16-Dec-2026 12:41:39",
+"desc": "Record Date",
+"text": "GAIL (India) Limited has informed the Exchange that Record date for the purpose of Dividend  is 22-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026124052_outcome.pdf",
+"rd": "2026-12-22",
+"amt": null,
+"key": "16-Dec-2026 12:41:39|GAIL (India) Limited|Record Date|https://nsearchives.nseindia.in/corporate/DEVIKA_16122026124052_outcome.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2026-12-22",
+"pdf_amt": 5.0,
+"pdf_rec": false
+},
+{
+"symbol": "GAIL",
+"company": "GAIL (India) Limited",
+"t": "16-Dec-2026 12:39:30",
+"desc": "Dividend",
+"text": "GAIL (India) Limited has informed the Exchange that Board of Directors at its meeting held on December 16, 2026, declared Interim Dividend of Rs. 5 per equity share.",
+"file": "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026123901_outcome.pdf",
+"rd": null,
+"amt": 5.0,
+"key": "16-Dec-2026 12:39:30|GAIL (India) Limited|Dividend|https://nsearchives.nseindia.in/corporate/DEVIKA_16122026123901_outcome.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": "2026-12-22",
+"pdf_amt": 5.0,
+"pdf_rec": false
 }
 ]
