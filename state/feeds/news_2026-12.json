@@ -7418,5 +7418,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "IOC",
+"company": "Indian Oil Corporation Limited",
+"t": "17-Dec-2026 12:39:39",
+"desc": "Board Meeting Intimation",
+"text": "INDIAN OIL CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_854_WebXMLFile_20261217_123938731.xml",
+"rd": null,
+"amt": null,
+"key": "17-Dec-2026 12:39:39|Indian Oil Corporation Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_854_WebXMLFile_20261217_123938731.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
