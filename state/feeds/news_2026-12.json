@@ -7978,5 +7978,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Corbett 03 2026 Trust",
+"t": "17-Dec-2026 17:11:15",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/Corbett03_17122026171108_Record_date_intimation_DSC.pdf",
+"rd": null,
+"amt": null,
+"key": "17-Dec-2026 17:11:15|Corbett 03 2026 Trust|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/Corbett03_17122026171108_Record_date_intimation_DSC.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
