@@ -8062,5 +8062,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "COALINDIA",
+"company": "Coal India Limited",
+"t": "18-Dec-2026 13:16:17",
+"desc": "Press Release",
+"text": "Coal India Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"Newspaper publications on  Transfer of Unclaimed Interim Dividend 2019-20 & Equity shares of CIL to IEPF Authority\".",
+"file": "https://nsearchives.nseindia.in/corporate/COALINDIA_18122026131523_due.pdf",
+"rd": null,
+"amt": null,
+"key": "18-Dec-2026 13:16:17|Coal India Limited|Press Release|https://nsearchives.nseindia.in/corporate/COALINDIA_18122026131523_due.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
