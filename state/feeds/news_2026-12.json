@@ -8124,5 +8124,39 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Exim Routes Limited",
+"t": "18-Dec-2026 16:12:11",
+"desc": "Record Date",
+"text": "Exim Routes Limited has informed the Exchange that Record date for the purpose of Dividend  is 24-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/EXIM_18122026161201_ERL_BM_OUTCOME_18-12-2026__2_.pdf",
+"rd": "2026-12-24",
+"amt": null,
+"key": "18-Dec-2026 16:12:11|Exim Routes Limited|Record Date|https://nsearchives.nseindia.in/corporate/EXIM_18122026161201_ERL_BM_OUTCOME_18-12-2026__2_.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2026-12-24",
+"pdf_amt": 0.27,
+"pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Exim Routes Limited",
+"t": "18-Dec-2026 16:11:14",
+"desc": "Dividend",
+"text": "Exim Routes Limited has informed the Exchange that Board of Directors at its meeting held on December 18, 2026, declared Interim Dividend of Rs. 0.27 per equity share.",
+"file": "https://nsearchives.nseindia.in/corporate/EXIM_18122026160936_ERL_BM_OUTCOME_18-12-2026__2_.pdf",
+"rd": null,
+"amt": 0.27,
+"key": "18-Dec-2026 16:11:14|Exim Routes Limited|Dividend|https://nsearchives.nseindia.in/corporate/EXIM_18122026160936_ERL_BM_OUTCOME_18-12-2026__2_.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": "2026-12-24",
+"pdf_amt": 0.27,
+"pdf_rec": false
 }
 ]
