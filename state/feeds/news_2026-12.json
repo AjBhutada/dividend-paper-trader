@@ -8079,5 +8079,36 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "APCOTEXIND",
+"company": "Apcotex Industries Limited",
+"t": "18-Dec-2026 14:23:11",
+"desc": "Copy of Newspaper Publication",
+"text": "Apcotex Industries Limited has informed the Exchange about Copy of Newspaper Publication - Notice to shareholders for transfer of Equity Shares & Dividend to Investor Education and Protection Fund (''IEPF'') Authority",
+"file": "https://nsearchives.nseindia.in/corporate/APCOTEXIND_18122026142300_Intimation_-_Signed.pdf",
+"rd": null,
+"amt": null,
+"key": "18-Dec-2026 14:23:11|Apcotex Industries Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/APCOTEXIND_18122026142300_Intimation_-_Signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
+},
+{
+"symbol": "SBCL",
+"company": "Shivalik Bimetal Controls Limited",
+"t": "18-Dec-2026 14:06:46",
+"desc": "Record Date",
+"text": "Shivalik Bimetal Controls Limited has informed the Exchange that Record date for the purpose of Bonus  is 24-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/SBCL_18122026140631_Intimation.pdf",
+"rd": null,
+"amt": null,
+"key": "18-Dec-2026 14:06:46|Shivalik Bimetal Controls Limited|Record Date|https://nsearchives.nseindia.in/corporate/SBCL_18122026140631_Intimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
