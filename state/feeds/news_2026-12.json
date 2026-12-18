@@ -8110,5 +8110,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "SBCL",
+"company": "Shivalik Bimetal Controls Limited",
+"t": "18-Dec-2026 15:55:31",
+"desc": "Revised Record date",
+"text": "Shivalik Bimetal Controls Limited had intimated the 24-Dec-2026 as the record date. The Company has now informed the Exchange that the Record date has been revised to 24-Dec-2026 for the purpose of BO.",
+"file": "https://nsearchives.nseindia.in/corporate/SBCL_18122026155412_Recorddate.pdf",
+"rd": null,
+"amt": null,
+"key": "18-Dec-2026 15:55:31|Shivalik Bimetal Controls Limited|Revised Record date|https://nsearchives.nseindia.in/corporate/SBCL_18122026155412_Recorddate.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
