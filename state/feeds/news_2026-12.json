@@ -8500,5 +8500,19 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Exim Routes Limited",
+"t": "19-Dec-2026 13:50:22",
+"desc": "Outcome of Board Meeting-XBRL",
+"text": "EXIM ROUTES LIMITED has informed the Exchange regarding Outcome of Board Meeting held on 18-Dec-2026 for Dividend",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_26528_WebXMLFile_20261219_135021493.xml",
+"rd": null,
+"amt": null,
+"key": "19-Dec-2026 13:50:22|Exim Routes Limited|Outcome of Board Meeting-XBRL|https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_26528_WebXMLFile_20261219_135021493.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
