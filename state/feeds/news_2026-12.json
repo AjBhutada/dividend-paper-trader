@@ -8514,5 +8514,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": false
+},
+{
+"symbol": "STYLAMIND",
+"company": "Stylam Industries Limited",
+"t": "19-Dec-2026 14:54:40",
+"desc": "Record Date",
+"text": "Stylam Industries Limited has informed the Exchange that Record date for the purpose of Split/Subdivision  is 28-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/STYLAMIND_19122026145419_Record_Date_Intimation.pdf",
+"rd": null,
+"amt": null,
+"key": "19-Dec-2026 14:54:40|Stylam Industries Limited|Record Date|https://nsearchives.nseindia.in/corporate/STYLAMIND_19122026145419_Record_Date_Intimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
