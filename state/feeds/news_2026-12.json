@@ -8483,5 +8483,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "AMNPLST",
+"company": "Amines & Plasticizers Limited",
+"t": "19-Dec-2026 12:02:30",
+"desc": "Copy of Newspaper Publication",
+"text": "Amines & Plasticizers Limited has informed the Exchange about Newspaper Advertisement of Notice to the Concerned Equity Shareholders regarding Transfer of Unpaid/Unclaimed Dividends and Equity Shares of the Company to IEPF",
+"file": "https://nsearchives.nseindia.in/corporate/OMKAR_19122026120118_APL_Adv_Reminder_letters_IEPF_SD.pdf",
+"rd": null,
+"amt": null,
+"key": "19-Dec-2026 12:02:30|Amines & Plasticizers Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/OMKAR_19122026120118_APL_Adv_Reminder_letters_IEPF_SD.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
