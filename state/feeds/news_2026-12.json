@@ -8469,5 +8469,19 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "IOB",
+"company": "Indian Overseas Bank",
+"t": "19-Dec-2026 11:29:37",
+"desc": "Updates",
+"text": "Indian Overseas Bank has informed the Exchange regarding 'Intimation of Record Date for Basel III Tier II Bonds'.",
+"file": "https://nsearchives.nseindia.in/corporate/IOB_19122026112840_FINAL_RECORD_DATE_DISCLOSURE.pdf",
+"rd": null,
+"amt": null,
+"key": "19-Dec-2026 11:29:37|Indian Overseas Bank|Updates|https://nsearchives.nseindia.in/corporate/IOB_19122026112840_FINAL_RECORD_DATE_DISCLOSURE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
