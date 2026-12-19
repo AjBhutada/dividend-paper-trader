@@ -8682,5 +8682,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "VIPIND",
+"company": "VIP Industries Limited",
+"t": "19-Dec-2026 17:25:47",
+"desc": "Copy of Newspaper Publication",
+"text": "VIP Industries Limited has informed the Exchange about Newspaper Advertisement published in The Free Press Journal (English) and Nav Shakti (Marathi) on Saturday, December 19, 2026, regarding the reminder letter sent to the shareholders of the Company whose dividend and equity shares are due to be transfer to the DEMAT Account of the IEPF Authority.",
+"file": "https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_19122026172520_SEupload.pdf",
+"rd": null,
+"amt": null,
+"key": "19-Dec-2026 17:25:47|VIP Industries Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_19122026172520_SEupload.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
