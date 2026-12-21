@@ -8699,5 +8699,33 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Idbi Capital Markets & Securities Limited",
+"t": "21-Dec-2026 11:00:56",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/ICMSCP_21122026110026_Record_Date_INE835F14245.pdf",
+"rd": null,
+"amt": null,
+"key": "21-Dec-2026 11:00:56|Idbi Capital Markets & Securities Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/ICMSCP_21122026110026_Record_Date_INE835F14245.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Food Corporation of India",
+"t": "21-Dec-2026 10:53:43",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/FCOI_21122026105207_Regulation_60_Series_VIIA_2027.pdf",
+"rd": null,
+"amt": null,
+"key": "21-Dec-2026 10:53:43|Food Corporation of India|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/FCOI_21122026105207_Regulation_60_Series_VIIA_2027.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
