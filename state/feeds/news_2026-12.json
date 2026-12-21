@@ -8937,5 +8937,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "IRCON",
+"company": "Ircon International Limited",
+"t": "21-Dec-2026 14:22:18",
+"desc": "Board Meeting Intimation",
+"text": "IRCON INTERNATIONAL LIMITED has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_16714_WebXMLFile_20261221_142217291.xml",
+"rd": null,
+"amt": null,
+"key": "21-Dec-2026 14:22:18|Ircon International Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_16714_WebXMLFile_20261221_142217291.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
