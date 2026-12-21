@@ -9920,5 +9920,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "RVNL",
+"company": "Rail Vikas Nigam Limited",
+"t": "21-Dec-2026 17:14:40",
+"desc": "Board Meeting Intimation",
+"text": "Rail Vikas Nigam Limited has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17412_WebXMLFile_20261221_171439615.xml",
+"rd": null,
+"amt": null,
+"key": "21-Dec-2026 17:14:40|Rail Vikas Nigam Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17412_WebXMLFile_20261221_171439615.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
