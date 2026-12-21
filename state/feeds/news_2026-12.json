@@ -9962,5 +9962,50 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "HCLTECH",
+"company": "HCL Technologies Limited",
+"t": "21-Dec-2026 19:25:03",
+"desc": "Board Meeting Intimation",
+"text": "HCL Technologies Limited has informed the Exchange about Board Meeting to be held on 12-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1828_WebXMLFile_20261221_192502500.xml",
+"rd": null,
+"amt": null,
+"key": "21-Dec-2026 19:25:03|HCL Technologies Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1828_WebXMLFile_20261221_192502500.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
+},
+{
+"symbol": "IRCTC",
+"company": "Indian Railway Catering And Tourism Corporation Limited",
+"t": "21-Dec-2026 19:17:59",
+"desc": "Board Meeting Intimation",
+"text": "INDIAN RAILWAY CATERING AND TOURISM CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to consider Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17586_WebXMLFile_20261221_191758189.xml",
+"rd": null,
+"amt": null,
+"key": "21-Dec-2026 19:17:59|Indian Railway Catering And Tourism Corporation Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17586_WebXMLFile_20261221_191758189.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
+},
+{
+"symbol": "IRCTC",
+"company": "Indian Railway Catering And Tourism Corporation Limited",
+"t": "21-Dec-2026 19:08:48",
+"desc": "Record Date",
+"text": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Record date for the purpose of Interim Dividend for FY 2026-27  is 01-Jan-2027 for determining eligibility of shareholders for payment of the said Interim Dividend, if declared by the Board of Directors in its meeting scheduled to be held on 28.12.2026.",
+"file": "https://nsearchives.nseindia.in/corporate/IRCTC_21122026190630_BoardMeetingandtradingwindowclosurenotice.pdf",
+"rd": "2027-01-01",
+"amt": null,
+"key": "21-Dec-2026 19:08:48|Indian Railway Catering And Tourism Corporation Limited|Record Date|https://nsearchives.nseindia.in/corporate/IRCTC_21122026190630_BoardMeetingandtradingwindowclosurenotice.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2027-01-01",
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
