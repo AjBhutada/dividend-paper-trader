@@ -10021,5 +10021,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "VIVIANA",
+"company": "Viviana Power Tech Limited",
+"t": "22-Dec-2026 00:06:28",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/VIVIANA_22122026000616_NSE_INTIMATION_FOR_RECORD_DATE_21012027.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 00:06:28|Viviana Power Tech Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/VIVIANA_22122026000616_NSE_INTIMATION_FOR_RECORD_DATE_21012027.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
