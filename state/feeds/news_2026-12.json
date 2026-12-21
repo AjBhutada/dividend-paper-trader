@@ -10007,5 +10007,19 @@
 "pdf_rd": "2027-01-01",
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "BIRLAMONEY",
+"company": "Aditya Birla Money Limited",
+"t": "21-Dec-2026 20:46:21",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/BIRLAMONEY_21122026204542_NSE_Intimation_of_Record_Date_INE865C14RN4_21122026_Sgd.pdf",
+"rd": null,
+"amt": null,
+"key": "21-Dec-2026 20:46:21|Aditya Birla Money Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/BIRLAMONEY_21122026204542_NSE_Intimation_of_Record_Date_INE865C14RN4_21122026_Sgd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
