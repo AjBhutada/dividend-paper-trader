@@ -10161,5 +10161,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "GODREJPROP",
+"company": "Godrej Properties Limited",
+"t": "22-Dec-2026 14:04:35",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/GODREJPROP_22122026140342_RecorddateIntimation.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 14:04:35|Godrej Properties Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/GODREJPROP_22122026140342_RecorddateIntimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "GODREJPROP",
+"company": "Godrej Properties Limited",
+"t": "22-Dec-2026 14:04:35",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/GODREJPROP_22122026140342_RecorddateIntimation.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 14:04:35|Godrej Properties Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/GODREJPROP_22122026140342_RecorddateIntimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "GODREJPROP",
+"company": "Godrej Properties Limited",
+"t": "22-Dec-2026 14:04:34",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/GODREJPROP_22122026140342_RecorddateIntimation.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 14:04:34|Godrej Properties Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/GODREJPROP_22122026140342_RecorddateIntimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
