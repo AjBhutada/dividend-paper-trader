@@ -10119,5 +10119,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Citicorp Finance (India) Limited",
+"t": "22-Dec-2026 12:59:15",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/CITIFL_22122026125155_Record_date_-_NSE_Letter_2027_.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 12:59:15|Citicorp Finance (India) Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/CITIFL_22122026125155_Record_date_-_NSE_Letter_2027_.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Citicorp Finance (India) Limited",
+"t": "22-Dec-2026 12:59:14",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/CITIFL_22122026125155_Record_date_-_NSE_Letter_2027_.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 12:59:14|Citicorp Finance (India) Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/CITIFL_22122026125155_Record_date_-_NSE_Letter_2027_.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Citicorp Finance (India) Limited",
+"t": "22-Dec-2026 12:59:13",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/CITIFL_22122026125155_Record_date_-_NSE_Letter_2027_.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 12:59:13|Citicorp Finance (India) Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/CITIFL_22122026125155_Record_date_-_NSE_Letter_2027_.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
