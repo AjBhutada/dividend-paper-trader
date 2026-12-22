@@ -10363,5 +10363,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": false
+},
+{
+"symbol": "CANFINHOME",
+"company": "Can Fin Homes Limited",
+"t": "22-Dec-2026 19:59:25",
+"desc": "Record Date",
+"text": "Can Fin Homes Limited has informed the Exchange that Record date for the purpose of Dividend  is 29-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/CANFINHOME_22122026195847_OUTCOMEOFBM.pdf",
+"rd": "2026-12-29",
+"amt": null,
+"key": "22-Dec-2026 19:59:25|Can Fin Homes Limited|Record Date|https://nsearchives.nseindia.in/corporate/CANFINHOME_22122026195847_OUTCOMEOFBM.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2026-12-29",
+"pdf_amt": 8.5,
+"pdf_rec": false
 }
 ]
