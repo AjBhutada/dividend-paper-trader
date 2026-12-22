@@ -10203,5 +10203,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "TVSSCS",
+"company": "TVS Supply Chain Solutions Limited",
+"t": "22-Dec-2026 15:00:43",
+"desc": "Record Date",
+"text": "TVS Supply Chain Solutions Limited has informed the Exchange that Record date for the purpose of Scheme of Amalgamation is 04th January 2027.",
+"file": "https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_22122026143041_SE_Disclosure_Notice_of_Record_Date.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 15:00:43|TVS Supply Chain Solutions Limited|Record Date|https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_22122026143041_SE_Disclosure_Notice_of_Record_Date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
