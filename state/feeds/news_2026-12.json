@@ -10273,5 +10273,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "ELGIRUBCO",
+"company": "Elgi Rubber Company Limited",
+"t": "22-Dec-2026 17:04:20",
+"desc": "Copy of Newspaper Publication",
+"text": "Elgi Rubber Company Limited has informed the Exchange about Copy of Newspaper Publication regarding transfer of unclaimed dividend relating to FY 2019-20 along with underlying shares to IEPF",
+"file": "https://nsearchives.nseindia.in/corporate/ELGIRUBCO_22122026170319_ELGIRUBCO_IEPF_22122026.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 17:04:20|Elgi Rubber Company Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/ELGIRUBCO_22122026170319_ELGIRUBCO_IEPF_22122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
