@@ -10290,5 +10290,33 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "AVP Infracon Limited",
+"t": "22-Dec-2026 17:50:40",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/AVPIPO_22122026175034_NSEComplianceRegulation60.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 17:50:40|AVP Infracon Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/AVPIPO_22122026175034_NSEComplianceRegulation60.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "TVSHLTD",
+"company": "TVS Holdings Limited",
+"t": "22-Dec-2026 17:27:03",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/SUNCLAYLTD_22122026172543_RecordDateIntimationSGD.pdf",
+"rd": null,
+"amt": null,
+"key": "22-Dec-2026 17:27:03|TVS Holdings Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/SUNCLAYLTD_22122026172543_RecordDateIntimationSGD.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
