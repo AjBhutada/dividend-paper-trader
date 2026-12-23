@@ -10380,5 +10380,39 @@
 "pdf_rd": "2026-12-29",
 "pdf_amt": 8.5,
 "pdf_rec": false
+},
+{
+"symbol": "IOC",
+"company": "Indian Oil Corporation Limited",
+"t": "23-Dec-2026 11:07:18",
+"desc": "Record Date",
+"text": "Indian Oil Corporation Limited has informed the Exchange that Record date for the purpose of Dividend  is 30-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/IOC_23122026110657_Outcome_of_BM_Int_Dividend_2026_27_S.pdf",
+"rd": "2026-12-30",
+"amt": null,
+"key": "23-Dec-2026 11:07:18|Indian Oil Corporation Limited|Record Date|https://nsearchives.nseindia.in/corporate/IOC_23122026110657_Outcome_of_BM_Int_Dividend_2026_27_S.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2026-12-23",
+"pdf_amt": 3.0,
+"pdf_rec": false
+},
+{
+"symbol": "IOC",
+"company": "Indian Oil Corporation Limited",
+"t": "23-Dec-2026 11:06:25",
+"desc": "Dividend",
+"text": "Indian Oil Corporation Limited has informed the Exchange that Board of Directors at its meeting held on December 23, 2026, declared Interim Dividend of Rs. 3 per equity share.",
+"file": "https://nsearchives.nseindia.in/corporate/IOC_23122026110612_Outcome_of_BM_Int_Dividend_2026_27_S.pdf",
+"rd": null,
+"amt": 3.0,
+"key": "23-Dec-2026 11:06:25|Indian Oil Corporation Limited|Dividend|https://nsearchives.nseindia.in/corporate/IOC_23122026110612_Outcome_of_BM_Int_Dividend_2026_27_S.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": "2026-12-23",
+"pdf_amt": 3.0,
+"pdf_rec": false
 }
 ]
