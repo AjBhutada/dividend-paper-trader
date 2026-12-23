@@ -10798,5 +10798,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "CANFINHOME",
+"company": "Can Fin Homes Limited",
+"t": "23-Dec-2026 17:54:48",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/CANFINHOME_23122026175350_CANFINHOMERecorddate15012027.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 17:54:48|Can Fin Homes Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/CANFINHOME_23122026175350_CANFINHOMERecorddate15012027.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "CANFINHOME",
+"company": "Can Fin Homes Limited",
+"t": "23-Dec-2026 17:54:48",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/CANFINHOME_23122026175350_CANFINHOMERecorddate15012027.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 17:54:48|Can Fin Homes Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/CANFINHOME_23122026175350_CANFINHOMERecorddate15012027.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "ICICI Securities Limited",
+"t": "23-Dec-2026 17:37:14",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/ISEC_DEBT_23122026173437_RECORD_DATE_JAN2027_NSE_A.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 17:37:14|ICICI Securities Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/ISEC_DEBT_23122026173437_RECORD_DATE_JAN2027_NSE_A.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
