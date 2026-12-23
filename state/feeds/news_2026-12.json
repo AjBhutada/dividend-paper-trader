@@ -10414,5 +10414,19 @@
 "pdf_rd": "2026-12-23",
 "pdf_amt": 3.0,
 "pdf_rec": false
+},
+{
+"symbol": "IOC",
+"company": "Indian Oil Corporation Limited",
+"t": "23-Dec-2026 11:30:43",
+"desc": "Outcome of Board Meeting-XBRL",
+"text": "INDIAN OIL CORPORATION LIMITED has informed the Exchange regarding Outcome of Board Meeting held on 23-Dec-2026 for Dividend",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_854_WebXMLFile_20261223_113043098.xml",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 11:30:43|Indian Oil Corporation Limited|Outcome of Board Meeting-XBRL|https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_854_WebXMLFile_20261223_113043098.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
