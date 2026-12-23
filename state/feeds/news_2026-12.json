@@ -10770,5 +10770,33 @@
 "pdf_rd": "2027-01-16",
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "TCS",
+"company": "Tata Consultancy Services Limited",
+"t": "23-Dec-2026 17:20:04",
+"desc": "Board Meeting Intimation",
+"text": "TATA CONSULTANCY SERVICES LIMITED has informed the Exchange about Board Meeting to be held on 12-Jan-2027 to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2212_WebXMLFile_20261223_172003476.xml",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 17:20:04|Tata Consultancy Services Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2212_WebXMLFile_20261223_172003476.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
+},
+{
+"symbol": null,
+"company": "Pnb Metlife India Insurance Company Limited",
+"t": "23-Dec-2026 17:01:22",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/pnbmetlife2018_23122026165918_NSE_Trading_Record_date_intimation_Dec_2026-signed.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 17:01:22|Pnb Metlife India Insurance Company Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/pnbmetlife2018_23122026165918_NSE_Trading_Record_date_intimation_Dec_2026-signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
