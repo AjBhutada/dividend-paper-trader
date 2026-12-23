@@ -10428,5 +10428,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": false
+},
+{
+"symbol": "HINDPETRO",
+"company": "Hindustan Petroleum Corporation Limited",
+"t": "23-Dec-2026 12:20:21",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/MJHPCL_23122026122003_Record_Date.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 12:20:21|Hindustan Petroleum Corporation Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/MJHPCL_23122026122003_Record_Date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "HINDPETRO",
+"company": "Hindustan Petroleum Corporation Limited",
+"t": "23-Dec-2026 12:18:55",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/MJHPCL_23122026121833_Record_Date.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 12:18:55|Hindustan Petroleum Corporation Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/MJHPCL_23122026121833_Record_Date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
