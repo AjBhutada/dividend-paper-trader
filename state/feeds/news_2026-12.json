@@ -10753,5 +10753,22 @@
 "pdf_rd": "2026-12-30",
 "pdf_amt": 3.0,
 "pdf_rec": false
+},
+{
+"symbol": "TCS",
+"company": "Tata Consultancy Services Limited",
+"t": "23-Dec-2026 16:49:52",
+"desc": "Record Date",
+"text": "Tata Consultancy Services Limited has informed the Exchange that Record date for the purpose of third interim Dividend  is 16-Jan-2027.",
+"file": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026164217_PriorIntimation_december2026.pdf",
+"rd": "2027-01-16",
+"amt": null,
+"key": "23-Dec-2026 16:49:52|Tata Consultancy Services Limited|Record Date|https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026164217_PriorIntimation_december2026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2027-01-16",
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
