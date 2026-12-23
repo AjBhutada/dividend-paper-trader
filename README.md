@@ -2,7 +2,7 @@
 
 **Dashboard: https://ajbhutada.github.io/dividend-paper-trader/**
 
-_Updated after the close on 23 Dec 2026. Paper money only: no real orders are placed._
+_Updated after the close on 24 Dec 2026. Paper money only: no real orders are placed._
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ _Updated after the close on 23 Dec 2026. Paper money only: no real orders are pl
 | Equity now | ₹5,00,000 (+0.0%) |
 | Closed trades | 0 |
 | Yearly rate so far | shown after 3 months |
-| Nifty Smallcap 250 since start | +0.9% |
+| Nifty Smallcap 250 since start | +1.7% |
 | Open positions | 0 using ₹0 of margin |
 | Per-share limit this quarter | ₹50,000 (2026Q4) |
 | Backtest expectation | about +2.3% per trade on the position, about 60% winners |
@@ -30,7 +30,10 @@ _None yet._
 _None yet._
 
 ## Skipped dividends and why
-_None yet._
+| Stock | Ex-date | Dividend % | Mcap (₹ cr) | Why skipped |
+|---|---|---|---|---|
+| CANFINHOME | 2026-12-29 | 1.07 | 10610 | market cap Rs 10,610 cr, outside 500-8,000 cr |
+| IOC | 2026-12-30 | 2.1 | 202395 | market cap Rs 202,395 cr, outside 500-8,000 cr |
 
 ## Rules in short
 - NSE EQ shares of ₹500–8,000 cr (₹500–2,500 cr first; ₹2,500–8,000 cr only when 20% of the account stays free afterwards) with a dividend of at least 0.5% of the price, at least ₹20 lakh traded a day, no circuit locks, no bonus/split nearby.
