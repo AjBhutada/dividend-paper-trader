@@ -106,5 +106,23 @@
 "subject": "BONUS 2:1",
 "recDate": "24-Dec-2026",
 "seen": "21-Dec-2026 06:12:14"
+},
+{
+"symbol": "IOC",
+"comp": "Indian Oil Corporation Limited",
+"exDate": "30-Dec-2026",
+"series": "EQ",
+"subject": "INTERIM DIVIDEND - RS 3 PER SHARE",
+"recDate": "30-Dec-2026",
+"seen": "23-Dec-2026 06:12:20"
+},
+{
+"symbol": "CANFINHOME",
+"comp": "Can Fin Homes Limited",
+"exDate": "29-Dec-2026",
+"series": "EQ",
+"subject": "INTERIM DIVIDEND - RS 8.50 PER SHARE",
+"recDate": "29-Dec-2026",
+"seen": "23-Dec-2026 06:12:19"
 }
 ]
