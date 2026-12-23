@@ -10456,5 +10456,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Vedika Credit Capital Limited",
+"t": "23-Dec-2026 14:00:25",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_23122026135955_NSEComplianceunderRegulation60INE04HY07161.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 14:00:25|Vedika Credit Capital Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_23122026135955_NSEComplianceunderRegulation60INE04HY07161.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "ULTRACEMCO",
+"company": "UltraTech Cement Limited",
+"t": "23-Dec-2026 13:59:13",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/ULTRACEMCO_23122026135838_SEinti.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 13:59:13|UltraTech Cement Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/ULTRACEMCO_23122026135838_SEinti.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Vedika Credit Capital Limited",
+"t": "23-Dec-2026 13:57:24",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_23122026135707_NSEComplianceunderRegulation60INE04HY07153.pdf",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 13:57:24|Vedika Credit Capital Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_23122026135707_NSEComplianceunderRegulation60INE04HY07153.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
