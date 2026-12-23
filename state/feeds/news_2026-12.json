@@ -10498,5 +10498,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "CAMS",
+"company": "Computer Age Management Services Limited",
+"t": "23-Dec-2026 14:42:31",
+"desc": "Board Meeting Intimation",
+"text": "Computer Age Management Services Limited has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_18776_WebXMLFile_20261223_144230960.xml",
+"rd": null,
+"amt": null,
+"key": "23-Dec-2026 14:42:31|Computer Age Management Services Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_18776_WebXMLFile_20261223_144230960.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
