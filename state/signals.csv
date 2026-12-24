@@ -1,3 +1,3 @@
 symbol,ex_date,last_cum_day,dividend,buy_day,status,reason,dividend_pct,mcap_cr,range
-CANFINHOME,2026-12-29,2026-12-28,8.5,2026-12-23,skip,"market cap Rs 10,610 cr, outside 500-8,000 cr",1.07,10610,"above 8,000 cr"
+CANFINHOME,2026-12-29,2026-12-28,8.5,2026-12-24,skip,"market cap Rs 10,610 cr, outside 500-8,000 cr",1.07,10610,"above 8,000 cr"
 IOC,2026-12-30,2026-12-29,3.0,2026-12-24,skip,"market cap Rs 202,395 cr, outside 500-8,000 cr",2.1,202395,"above 8,000 cr"
