@@ -11437,5 +11437,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "IRCON",
+"company": "Ircon International Limited",
+"t": "24-Dec-2026 13:27:31",
+"desc": "Outcome of Board Meeting-XBRL",
+"text": "Ircon International Limited has informed the Exchange regarding Outcome of Board Meeting held on 24-Dec-2026 for Dividend",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_16714_WebXMLFile_20261224_132730600.xml",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 13:27:31|Ircon International Limited|Outcome of Board Meeting-XBRL|https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_16714_WebXMLFile_20261224_132730600.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
