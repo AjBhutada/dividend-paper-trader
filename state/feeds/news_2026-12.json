@@ -11235,5 +11235,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "GODREJIND",
+"company": "Godrej Industries Limited",
+"t": "24-Dec-2026 10:35:50",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/Anupama_24122026103003_IntimationofRecordDateforNCDJantoMarch2027_sd.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 10:35:50|Godrej Industries Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/Anupama_24122026103003_IntimationofRecordDateforNCDJantoMarch2027_sd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "SHRIRAMFIN",
+"company": "Shriram Finance Limited",
+"t": "24-Dec-2026 10:35:06",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/Mathew_24122026103427_NSERecordDateCP.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 10:35:06|Shriram Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/Mathew_24122026103427_NSERecordDateCP.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "SHRIRAMFIN",
+"company": "Shriram Finance Limited",
+"t": "24-Dec-2026 10:35:05",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/Mathew_24122026103427_NSERecordDateCP.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 10:35:05|Shriram Finance Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/Mathew_24122026103427_NSERecordDateCP.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
