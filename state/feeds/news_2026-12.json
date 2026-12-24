@@ -11527,5 +11527,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "JUBLINGREA",
+"company": "Jubilant Ingrevia Limited",
+"t": "24-Dec-2026 15:42:32",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/JUBLINGREA_24122026154217_Intimation_Of_Record_Date_For_Maturity_Of_Commercial_Paper.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 15:42:32|Jubilant Ingrevia Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/JUBLINGREA_24122026154217_Intimation_Of_Record_Date_For_Maturity_Of_Commercial_Paper.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "JUBLINGREA",
+"company": "Jubilant Ingrevia Limited",
+"t": "24-Dec-2026 15:39:29",
+"desc": "Updates",
+"text": "Jubilant Ingrevia Limited has informed the Exchange regarding Record Date for maturity of Commercial Paper",
+"file": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_24122026153843_Intimation_Of_Record_Date_For_Maturity_Of_Commercial_Paper.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 15:39:29|Jubilant Ingrevia Limited|Updates|https://nsearchives.nseindia.in/corporate/JUBLINGREA_24122026153843_Intimation_Of_Record_Date_For_Maturity_Of_Commercial_Paper.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
