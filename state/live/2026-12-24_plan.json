@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-24",
+ "made_at": "2026-12-24 09:05",
+ "buys": [],
+ "signals": [
+  {
+   "symbol": "CANFINHOME",
+   "ex_date": "2026-12-29",
+   "last_cum_day": "2026-12-28",
+   "dividend": 8.5,
+   "buy_day": "2026-12-24",
+   "status": "skip",
+   "reason": "market cap Rs 10,610 cr, outside 500-8,000 cr",
+   "dividend_pct": 1.07,
+   "mcap_cr": 10610,
+   "range": "above 8,000 cr"
+  },
+  {
+   "symbol": "IOC",
+   "ex_date": "2026-12-30",
+   "last_cum_day": "2026-12-29",
+   "dividend": 3.0,
+   "buy_day": "2026-12-24",
+   "status": "skip",
+   "reason": "market cap Rs 202,395 cr, outside 500-8,000 cr",
+   "dividend_pct": 2.1,
+   "mcap_cr": 202395,
+   "range": "above 8,000 cr"
+  }
+ ]
+}
