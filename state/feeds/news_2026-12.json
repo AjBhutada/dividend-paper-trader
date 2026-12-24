@@ -11555,5 +11555,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "NAVA",
+"company": "NAVA LIMITED",
+"t": "24-Dec-2026 16:19:37",
+"desc": "Copy of Newspaper Publication",
+"text": "NAVA LIMITED Newspaper publication - Notice to shareholders w.r.t unpaid/ unclaimed dividends & shares.",
+"file": "https://nsearchives.nseindia.in/corporate/NBVENTURES_24122026161859_Dsiclosure.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 16:19:37|NAVA LIMITED|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/NBVENTURES_24122026161859_Dsiclosure.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
