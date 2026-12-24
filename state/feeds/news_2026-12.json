@@ -11347,5 +11347,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "MOTILALOFS",
+"company": "Motilal Oswal Financial Services Limited",
+"t": "24-Dec-2026 12:10:04",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/MOTILALOFS_24122026120701_Intimation_Reg_60_2__February_2027.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 12:10:04|Motilal Oswal Financial Services Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/MOTILALOFS_24122026120701_Intimation_Reg_60_2__February_2027.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "MOTILALOFS",
+"company": "Motilal Oswal Financial Services Limited",
+"t": "24-Dec-2026 12:10:03",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/MOTILALOFS_24122026120701_Intimation_Reg_60_2__February_2027.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 12:10:03|Motilal Oswal Financial Services Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/MOTILALOFS_24122026120701_Intimation_Reg_60_2__February_2027.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
