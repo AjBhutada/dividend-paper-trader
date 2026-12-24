@@ -12384,5 +12384,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Prisma Global Limited",
+"t": "24-Dec-2026 18:14:12",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PRISMA_24122026181248_2026_12_24_Intimation_of_Record_date_-_signed.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 18:14:12|Prisma Global Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PRISMA_24122026181248_2026_12_24_Intimation_of_Record_date_-_signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
