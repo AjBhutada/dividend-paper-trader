@@ -12916,5 +12916,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "SHUKRAMED",
+"company": "Shukra Medtech Limited",
+"t": "24-Dec-2026 19:02:12",
+"desc": "Record Date",
+"text": "Shukra Medtech Limited has informed the Exchange that Record date for the purpose of Dividend  is 11-Jan-2027.",
+"file": "https://nsearchives.nseindia.in/corporate/SHUKRA_24122026190108_Shukra_BM_Outcome_Revised.pdf",
+"rd": "2027-01-11",
+"amt": null,
+"key": "24-Dec-2026 19:02:12|Shukra Medtech Limited|Record Date|https://nsearchives.nseindia.in/corporate/SHUKRA_24122026190108_Shukra_BM_Outcome_Revised.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2027-01-11",
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
