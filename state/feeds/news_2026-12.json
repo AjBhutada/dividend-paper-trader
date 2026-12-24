@@ -12933,5 +12933,19 @@
 "pdf_rd": "2027-01-11",
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": null,
+"company": "India Infrastructure Finance Company Limited",
+"t": "24-Dec-2026 19:35:57",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/IIFCL3_24122026193520_Intimation_of_record_date_under_Regulation_60.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 19:35:57|India Infrastructure Finance Company Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/IIFCL3_24122026193520_Intimation_of_record_date_under_Regulation_60.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
