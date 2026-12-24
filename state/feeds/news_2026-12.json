@@ -11389,5 +11389,53 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "IRCON",
+"company": "Ircon International Limited",
+"t": "24-Dec-2026 13:15:24",
+"desc": "Record Date",
+"text": "Ircon International Limited has informed the Exchange that Record date for the purpose of Dividend  is 31-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/IRCON_24122026131508_STXBODOUTCOME.pdf",
+"rd": "2026-12-31",
+"amt": null,
+"key": "24-Dec-2026 13:15:24|Ircon International Limited|Record Date|https://nsearchives.nseindia.in/corporate/IRCON_24122026131508_STXBODOUTCOME.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2026-12-31",
+"pdf_amt": 2.0,
+"pdf_rec": false
+},
+{
+"symbol": "IRCON",
+"company": "Ircon International Limited",
+"t": "24-Dec-2026 13:14:26",
+"desc": "Dividend",
+"text": "Ircon International Limited has informed the Exchange that Board of Directors at its meeting held on December 24, 2026, declared Interim Dividend of Rs. 2 per equity share.",
+"file": "https://nsearchives.nseindia.in/corporate/IRCON_24122026131406_STXBODOUTCOME.pdf",
+"rd": null,
+"amt": 2.0,
+"key": "24-Dec-2026 13:14:26|Ircon International Limited|Dividend|https://nsearchives.nseindia.in/corporate/IRCON_24122026131406_STXBODOUTCOME.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": "2026-12-31",
+"pdf_amt": 2.0,
+"pdf_rec": false
+},
+{
+"symbol": null,
+"company": "Alpha Alternatives Financial Services Private Limited",
+"t": "24-Dec-2026 12:57:36",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/provincial93_24122026125715_Reg_60_Intimation.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 12:57:36|Alpha Alternatives Financial Services Private Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/provincial93_24122026125715_Reg_60_Intimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
