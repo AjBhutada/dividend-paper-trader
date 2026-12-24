@@ -11375,5 +11375,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "FCL",
+"company": "Fineotex Chemical Limited",
+"t": "24-Dec-2026 12:33:05",
+"desc": "Record Date",
+"text": "Fineotex Chemical Limited has informed the Exchange that Record date for the purpose of Meeting  is 08-Jan-2027.",
+"file": "https://nsearchives.nseindia.in/corporate/FCL_24122026123255_IntimationEGMNotice24122026.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 12:33:05|Fineotex Chemical Limited|Record Date|https://nsearchives.nseindia.in/corporate/FCL_24122026123255_IntimationEGMNotice24122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
