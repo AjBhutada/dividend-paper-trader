@@ -11479,5 +11479,53 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "RVNL",
+"company": "Rail Vikas Nigam Limited",
+"t": "24-Dec-2026 15:24:48",
+"desc": "Record Date",
+"text": "Rail Vikas Nigam Limited has informed the Exchange that Record date for the purpose of Dividend  is 31-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/RVNL_24122026152418_OUTCOMEOFBOD.pdf",
+"rd": "2026-12-31",
+"amt": null,
+"key": "24-Dec-2026 15:24:48|Rail Vikas Nigam Limited|Record Date|https://nsearchives.nseindia.in/corporate/RVNL_24122026152418_OUTCOMEOFBOD.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2026-12-31",
+"pdf_amt": 1.0,
+"pdf_rec": false
+},
+{
+"symbol": "RVNL",
+"company": "Rail Vikas Nigam Limited",
+"t": "24-Dec-2026 15:23:43",
+"desc": "Dividend",
+"text": "Rail Vikas Nigam Limited has informed the Exchange that Board of Directors at its meeting held on December 24, 2026, declared Interim Dividend of Re. 1 per equity share.",
+"file": "https://nsearchives.nseindia.in/corporate/RVNL_24122026152310_OUTCOMEOFBOD.pdf",
+"rd": null,
+"amt": 1.0,
+"key": "24-Dec-2026 15:23:43|Rail Vikas Nigam Limited|Dividend|https://nsearchives.nseindia.in/corporate/RVNL_24122026152310_OUTCOMEOFBOD.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": "2026-12-31",
+"pdf_amt": 1.0,
+"pdf_rec": false
+},
+{
+"symbol": null,
+"company": "SUNDARAM HOME FINANCE LIMITED",
+"t": "24-Dec-2026 14:57:47",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/GSUNDARARAJAN_24122026145621_24122026.pdf",
+"rd": null,
+"amt": null,
+"key": "24-Dec-2026 14:57:47|SUNDARAM HOME FINANCE LIMITED|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/GSUNDARARAJAN_24122026145621_24122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
