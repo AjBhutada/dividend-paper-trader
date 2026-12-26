@@ -13115,5 +13115,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "ASMS",
+"company": "Avio Smart Market Stack Limited",
+"t": "26-Dec-2026 16:33:57",
+"desc": "Record Date",
+"text": "Avio Smart Market Stack Limited has informed the Exchange that Record date for the purpose of Rights  is 30-Dec-2026.",
+"file": "https://nsearchives.nseindia.in/corporate/BARTRONICS1_26122026163344_ASMS_Intimation_of_Record_date.pdf",
+"rd": null,
+"amt": null,
+"key": "26-Dec-2026 16:33:57|Avio Smart Market Stack Limited|Record Date|https://nsearchives.nseindia.in/corporate/BARTRONICS1_26122026163344_ASMS_Intimation_of_Record_date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
