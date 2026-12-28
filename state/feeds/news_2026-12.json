@@ -14264,5 +14264,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "SIYSIL",
+"company": "Siyaram Silk Mills Limited",
+"t": "28-Dec-2026 18:22:39",
+"desc": "Copy of Newspaper Publication",
+"text": "Siyaram Silk Mills Limited has informed the Exchange about Copy of Newspaper Publication dated 28th December, 2026 regarding Transfer of Dividend/ Shares to Investor Education and Protection Fund Authority published in The Free Press Journal and Navshakti",
+"file": "https://nsearchives.nseindia.in/corporate/SIYSIL_28122026182122_SE_IEPFADVERTISEMENT_28122026_F.pdf",
+"rd": null,
+"amt": null,
+"key": "28-Dec-2026 18:22:39|Siyaram Silk Mills Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/SIYSIL_28122026182122_SE_IEPFADVERTISEMENT_28122026_F.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
