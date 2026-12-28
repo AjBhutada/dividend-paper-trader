@@ -13222,5 +13222,22 @@
 "pdf_rd": "2027-01-01",
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "IRCTC",
+"company": "Indian Railway Catering And Tourism Corporation Limited",
+"t": "28-Dec-2026 12:58:25",
+"desc": "General Updates",
+"text": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about communication regarding Tax Deducted at Source (TDS) on Interim Dividend for the Financial Year 2026-27.",
+"file": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026125709_STXTDSDEC2026.pdf",
+"rd": null,
+"amt": null,
+"key": "28-Dec-2026 12:58:25|Indian Railway Catering And Tourism Corporation Limited|General Updates|https://nsearchives.nseindia.in/corporate/IRCTC_28122026125709_STXTDSDEC2026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": "2027-01-01",
+"pdf_amt": 12.0,
+"pdf_rec": false
 }
 ]
