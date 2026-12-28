@@ -13191,5 +13191,36 @@
 "pdf_rd": null,
 "pdf_amt": null,
 "pdf_rec": false
+},
+{
+"symbol": "IRCTC",
+"company": "Indian Railway Catering And Tourism Corporation Limited",
+"t": "28-Dec-2026 12:44:08",
+"desc": "Outcome of Board Meeting-XBRL",
+"text": "Indian Railway Catering and Tourism Corporation Limited has informed the Exchange regarding Outcome of Board Meeting held on 28-Dec-2026 for Dividend",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_17586_WebXMLFile_20261228_124407707.xml",
+"rd": null,
+"amt": null,
+"key": "28-Dec-2026 12:44:08|Indian Railway Catering And Tourism Corporation Limited|Outcome of Board Meeting-XBRL|https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_17586_WebXMLFile_20261228_124407707.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
+},
+{
+"symbol": "IRCTC",
+"company": "Indian Railway Catering And Tourism Corporation Limited",
+"t": "28-Dec-2026 12:30:32",
+"desc": "Record Date",
+"text": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Record date for the purpose of Dividend  is 01-Jan-2027.",
+"file": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026123014_Outcome28122026.pdf",
+"rd": "2027-01-01",
+"amt": null,
+"key": "28-Dec-2026 12:30:32|Indian Railway Catering And Tourism Corporation Limited|Record Date|https://nsearchives.nseindia.in/corporate/IRCTC_28122026123014_Outcome28122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true,
+"pdf_rd": "2027-01-01",
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
