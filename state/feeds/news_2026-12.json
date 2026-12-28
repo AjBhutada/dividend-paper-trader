@@ -13157,5 +13157,39 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "IRCTC",
+"company": "Indian Railway Catering And Tourism Corporation Limited",
+"t": "28-Dec-2026 12:25:38",
+"desc": "Dividend",
+"text": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Board of Directors at its meeting held on December 28, 2026, declared Interim Dividend of Rs. 6 per equity share.",
+"file": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026122441_Outcome28122026.pdf",
+"rd": null,
+"amt": 6.0,
+"key": "28-Dec-2026 12:25:38|Indian Railway Catering And Tourism Corporation Limited|Dividend|https://nsearchives.nseindia.in/corporate/IRCTC_28122026122441_Outcome28122026.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": "2027-01-01",
+"pdf_amt": null,
+"pdf_rec": false
+},
+{
+"symbol": "JAMNAAUTO",
+"company": "Jamna Auto Industries Limited",
+"t": "28-Dec-2026 12:17:47",
+"desc": "Copy of Newspaper Publication",
+"text": "Jamna Auto Industries Limited has informed the Exchange about Copy of Newspaper Publication with respect to transfer of Second Interim Unclaimed Dividend and Equity Shares for the financial year 2019-20 to Investor Education and Protection Fund.",
+"file": "https://nsearchives.nseindia.in/corporate/JAMNAAUTO_28122026121713_Intimation.pdf",
+"rd": null,
+"amt": null,
+"key": "28-Dec-2026 12:17:47|Jamna Auto Industries Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/JAMNAAUTO_28122026121713_Intimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
