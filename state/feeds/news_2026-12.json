@@ -14250,5 +14250,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "SCPL",
+"company": "Sheetal Cool Products Limited",
+"t": "28-Dec-2026 17:43:00",
+"desc": "Record Date",
+"text": "Sheetal Cool Products Limited has informed the Exchange that Record date for the purpose of Bonus & Split/Subdivision  is 07-Jan-2027.",
+"file": "https://nsearchives.nseindia.in/corporate/SCPLCO_28122026174232_SCPL_Record_Date_Intimation_-_Sign.pdf",
+"rd": null,
+"amt": null,
+"key": "28-Dec-2026 17:43:00|Sheetal Cool Products Limited|Record Date|https://nsearchives.nseindia.in/corporate/SCPLCO_28122026174232_SCPL_Record_Date_Intimation_-_Sign.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
