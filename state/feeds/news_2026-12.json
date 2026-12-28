@@ -13239,5 +13239,22 @@
 "pdf_rd": "2027-01-01",
 "pdf_amt": 12.0,
 "pdf_rec": false
+},
+{
+"symbol": "PLASTIBLEN",
+"company": "Plastiblends India Limited",
+"t": "28-Dec-2026 13:34:06",
+"desc": "Copy of Newspaper Publication",
+"text": "Plastiblends India Limited has informed the Exchange about Copy of Newspaper Publication of notice to shareholders regarding transfer of unclaimed dividend and corresponding shares to IEPF",
+"file": "https://nsearchives.nseindia.in/corporate/PLASTIBLEN_28122026133344_SE-IEPF_Notice_Newspaper_covering_letter_Dec2026full.pdf",
+"rd": null,
+"amt": null,
+"key": "28-Dec-2026 13:34:06|Plastiblends India Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/PLASTIBLEN_28122026133344_SE-IEPF_Notice_Newspaper_covering_letter_Dec2026full.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
