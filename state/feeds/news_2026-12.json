@@ -14617,5 +14617,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "ESABINDIA",
+"company": "Esab India Limited",
+"t": "29-Dec-2026 16:41:04",
+"desc": "Board Meeting Intimation",
+"text": "ESAB INDIA LIMITED has informed the Exchange about Board Meeting to be held on 10-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
+"file": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1151_WebXMLFile_20261229_164103105.xml",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 16:41:04|Esab India Limited|Board Meeting Intimation|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1151_WebXMLFile_20261229_164103105.xml",
+"amt_text": null,
+"rec": false,
+"rd_news": false
 }
 ]
