@@ -14645,5 +14645,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Tvs Credit Services Limited",
+"t": "29-Dec-2026 17:28:22",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/tvscs2008_29122026172748_RecordDateIntimation_Q4FY27Signed.pdf",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 17:28:22|Tvs Credit Services Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/tvscs2008_29122026172748_RecordDateIntimation_Q4FY27Signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Tvs Credit Services Limited",
+"t": "29-Dec-2026 17:28:21",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/tvscs2008_29122026172748_RecordDateIntimation_Q4FY27Signed.pdf",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 17:28:21|Tvs Credit Services Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/tvscs2008_29122026172748_RecordDateIntimation_Q4FY27Signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
