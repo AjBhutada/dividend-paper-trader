@@ -14673,5 +14673,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Vertis Infrastructure Trust",
+"t": "29-Dec-2026 20:06:47",
+"desc": "Updates",
+"text": "Vertis Infrastructure Trust has informed the Exchange regarding record date in terms of Regulation 60(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"file": "https://nsearchives.nseindia.in/corporate/HIGHWAYS_29122026200611_Intimation_RecordDate.pdf",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 20:06:47|Vertis Infrastructure Trust|Updates|https://nsearchives.nseindia.in/corporate/HIGHWAYS_29122026200611_Intimation_RecordDate.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
