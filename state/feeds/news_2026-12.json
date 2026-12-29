@@ -14337,5 +14337,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Hdfc Securities Limited",
+"t": "29-Dec-2026 11:52:59",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/HDFC2_29122026115048_INE700G14XD3_NSE.pdf",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 11:52:59|Hdfc Securities Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/HDFC2_29122026115048_INE700G14XD3_NSE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Hdfc Securities Limited",
+"t": "29-Dec-2026 11:35:25",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/HDFC2_29122026113449_INE700G14XJ0_NSE.pdf",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 11:35:25|Hdfc Securities Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/HDFC2_29122026113449_INE700G14XJ0_NSE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
