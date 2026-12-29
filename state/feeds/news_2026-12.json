@@ -14477,5 +14477,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "PATELENG",
+"company": "Patel Engineering Limited",
+"t": "29-Dec-2026 14:39:25",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PATELENG_29122026143826_Recorddateintimation.pdf",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 14:39:25|Patel Engineering Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PATELENG_29122026143826_Recorddateintimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "PATELENG",
+"company": "Patel Engineering Limited",
+"t": "29-Dec-2026 14:39:24",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PATELENG_29122026143826_Recorddateintimation.pdf",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 14:39:24|Patel Engineering Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PATELENG_29122026143826_Recorddateintimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "PATELENG",
+"company": "Patel Engineering Limited",
+"t": "29-Dec-2026 14:39:24",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/PATELENG_29122026143826_Recorddateintimation.pdf",
+"rd": null,
+"amt": null,
+"key": "29-Dec-2026 14:39:24|Patel Engineering Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/PATELENG_29122026143826_Recorddateintimation.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
