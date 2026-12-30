@@ -15191,5 +15191,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "ICICI Securities Limited",
+"t": "30-Dec-2026 17:29:57",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/ISEC_DEBT_30122026172753_RECORDDATE.pdf",
+"rd": null,
+"amt": null,
+"key": "30-Dec-2026 17:29:57|ICICI Securities Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/ISEC_DEBT_30122026172753_RECORDDATE.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
