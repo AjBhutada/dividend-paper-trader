@@ -15205,5 +15205,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "NHPC",
+"company": "NHPC Limited",
+"t": "30-Dec-2026 18:09:39",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/NHPC_30122026180841_STX_AE_Series_RD.pdf",
+"rd": null,
+"amt": null,
+"key": "30-Dec-2026 18:09:39|NHPC Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/NHPC_30122026180841_STX_AE_Series_RD.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
