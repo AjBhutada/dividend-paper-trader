@@ -14687,5 +14687,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "POWERGRID",
+"company": "Power Grid Corporation of India Limited",
+"t": "30-Dec-2026 11:11:47",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/POWERGRID1_30122026111047_48_Signed.pdf",
+"rd": null,
+"amt": null,
+"key": "30-Dec-2026 11:11:47|Power Grid Corporation of India Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/POWERGRID1_30122026111047_48_Signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "POWERGRID",
+"company": "Power Grid Corporation of India Limited",
+"t": "30-Dec-2026 11:09:18",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/POWERGRID1_30122026110723_GOI_Signed.pdf",
+"rd": null,
+"amt": null,
+"key": "30-Dec-2026 11:09:18|Power Grid Corporation of India Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/POWERGRID1_30122026110723_GOI_Signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
