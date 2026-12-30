@@ -10,7 +10,7 @@ _Updated after the close on 30 Dec 2026. Paper money only: no real orders are pl
 | Equity now | ₹5,00,000 (+0.0%) |
 | Closed trades | 0 |
 | Yearly rate so far | shown after 3 months |
-| Nifty Smallcap 250 since start | +0.7% |
+| Nifty Smallcap 250 since start | -0.8% |
 | Open positions | 0 using ₹0 of margin |
 | Per-share limit this quarter | ₹50,000 (2026Q4) |
 | Backtest expectation | about +2.3% per trade on the position, about 60% winners |
@@ -32,7 +32,6 @@ _None yet._
 ## Skipped dividends and why
 | Stock | Ex-date | Dividend % | Mcap (₹ cr) | Why skipped |
 |---|---|---|---|---|
-| IOC | 2026-12-30 | 2.1 | 202395 | market cap Rs 202,395 cr, outside 500-8,000 cr |
 | IRCON | 2026-12-31 | 1.81 | 10429 | market cap Rs 10,429 cr, outside 500-8,000 cr |
 | IRCTC | 2027-01-01 | 1.34 | 35917 | market cap Rs 35,917 cr, outside 500-8,000 cr |
 | RVNL | 2026-12-31 | 0.52 | 40355 | market cap Rs 40,355 cr, outside 500-8,000 cr |
