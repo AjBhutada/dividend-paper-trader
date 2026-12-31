@@ -40,5 +40,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "AMBUJACEM",
+"company": "Ambuja Cements Limited",
+"t": "01-Jan-2027 01:58:34",
+"desc": "Record Date",
+"text": "Ambuja Cements Limited has informed the Exchange about the Record date for the purpose of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited",
+"file": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027015512_ACL_Record_date.pdf",
+"rd": null,
+"amt": null,
+"key": "01-Jan-2027 01:58:34|Ambuja Cements Limited|Record Date|https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027015512_ACL_Record_date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
