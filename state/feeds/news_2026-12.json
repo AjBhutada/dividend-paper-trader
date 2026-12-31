@@ -16185,5 +16185,22 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "INDIAMART",
+"company": "Indiamart Intermesh Limited",
+"t": "31-Dec-2026 17:34:52",
+"desc": "Copy of Newspaper Publication",
+"text": "Intimation of Newspaper Advertisement and reminder letter to the shareholders with respect to transfer of equity shares and dividend to Investor Education and Protection Fund ( IEPF ).",
+"file": "https://nsearchives.nseindia.in/corporate/INDIAMART_31122026173355_IntimationletterNewspaperpublication.pdf",
+"rd": null,
+"amt": null,
+"key": "31-Dec-2026 17:34:52|Indiamart Intermesh Limited|Copy of Newspaper Publication|https://nsearchives.nseindia.in/corporate/INDIAMART_31122026173355_IntimationletterNewspaperpublication.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": false,
+"pdf_rd": null,
+"pdf_amt": null,
+"pdf_rec": false
 }
 ]
