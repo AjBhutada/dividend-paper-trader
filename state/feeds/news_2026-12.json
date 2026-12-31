@@ -15219,5 +15219,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Sungarner Energies Limited",
+"t": "31-Dec-2026 11:35:46",
+"desc": "Record Date",
+"text": "Sungarner Energies Limited has informed the Exchange that Record date for the purpose of Bonus  is 07-Jan-2027.",
+"file": "https://nsearchives.nseindia.in/corporate/SUNGARNER_31122026113157_Intimation_of_Record_datesigned.pdf",
+"rd": null,
+"amt": null,
+"key": "31-Dec-2026 11:35:46|Sungarner Energies Limited|Record Date|https://nsearchives.nseindia.in/corporate/SUNGARNER_31122026113157_Intimation_of_Record_datesigned.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
