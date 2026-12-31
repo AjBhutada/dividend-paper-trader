@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-31",
+ "made_at": "2026-12-31 09:05",
+ "buys": [],
+ "signals": [
+  {
+   "symbol": "IRCTC",
+   "ex_date": "2027-01-01",
+   "last_cum_day": "2026-12-31",
+   "dividend": 6.0,
+   "buy_day": "2026-12-30",
+   "status": "skip",
+   "reason": "market cap Rs 35,917 cr, outside 500-8,000 cr",
+   "dividend_pct": 1.34,
+   "mcap_cr": 35917,
+   "range": "above 8,000 cr"
+  }
+ ]
+}
