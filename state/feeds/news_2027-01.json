@@ -12,5 +12,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "ACC",
+"company": "ACC Limited",
+"t": "01-Jan-2027 01:46:01",
+"desc": "Record Date",
+"text": "ACC Limited has informed the Exchange about Intimation of Record Date in the matter of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited",
+"file": "https://nsearchives.nseindia.in/corporate/ACC_1_01012027013935_ACC_Effectiveness_of_Scheme.pdf",
+"rd": null,
+"amt": null,
+"key": "01-Jan-2027 01:46:01|ACC Limited|Record Date|https://nsearchives.nseindia.in/corporate/ACC_1_01012027013935_ACC_Effectiveness_of_Scheme.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "AMBUJACEM",
+"company": "Ambuja Cements Limited",
+"t": "01-Jan-2027 01:38:33",
+"desc": "Record Date",
+"text": "Ambuja Cements Limited has informed the Exchange that Record date for the purpose of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+"file": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027013658_ACL_EffectivenessofScheme.pdf",
+"rd": null,
+"amt": null,
+"key": "01-Jan-2027 01:38:33|Ambuja Cements Limited|Record Date|https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027013658_ACL_EffectivenessofScheme.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
