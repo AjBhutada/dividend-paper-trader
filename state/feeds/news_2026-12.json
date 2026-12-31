@@ -15233,5 +15233,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Vedika Credit Capital Limited",
+"t": "31-Dec-2026 12:42:02",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_31122026124019_1113NSEComplianceunderRegulation60INE04HY08011.pdf",
+"rd": null,
+"amt": null,
+"key": "31-Dec-2026 12:42:02|Vedika Credit Capital Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_31122026124019_1113NSEComplianceunderRegulation60INE04HY08011.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Vedika Credit Capital Limited",
+"t": "31-Dec-2026 12:34:13",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_31122026123222_1109NSEComplianceunderRegulation60INE04HY07427.pdf",
+"rd": null,
+"amt": null,
+"key": "31-Dec-2026 12:34:13|Vedika Credit Capital Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_31122026123222_1109NSEComplianceunderRegulation60INE04HY07427.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": null,
+"company": "Vedika Credit Capital Limited",
+"t": "31-Dec-2026 12:29:32",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_31122026122747_1111NSEComplianceunderRegulation60INE04HY07229.pdf",
+"rd": null,
+"amt": null,
+"key": "31-Dec-2026 12:29:32|Vedika Credit Capital Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/VEDIKACREDIT_31122026122747_1111NSEComplianceunderRegulation60INE04HY07229.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
