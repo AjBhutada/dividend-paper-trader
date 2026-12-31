@@ -10,7 +10,7 @@ _Updated after the close on 31 Dec 2026. Paper money only: no real orders are pl
 | Equity now | ₹5,00,000 (+0.0%) |
 | Closed trades | 0 |
 | Yearly rate so far | shown after 3 months |
-| Nifty Smallcap 250 since start | -0.8% |
+| Nifty Smallcap 250 since start | -0.2% |
 | Open positions | 0 using ₹0 of margin |
 | Per-share limit this quarter | ₹50,000 (2026Q4) |
 | Backtest expectation | about +2.3% per trade on the position, about 60% winners |
@@ -32,9 +32,7 @@ _None yet._
 ## Skipped dividends and why
 | Stock | Ex-date | Dividend % | Mcap (₹ cr) | Why skipped |
 |---|---|---|---|---|
-| IRCON | 2026-12-31 | 1.81 | 10429 | market cap Rs 10,429 cr, outside 500-8,000 cr |
 | IRCTC | 2027-01-01 | 1.34 | 35917 | market cap Rs 35,917 cr, outside 500-8,000 cr |
-| RVNL | 2026-12-31 | 0.52 | 40355 | market cap Rs 40,355 cr, outside 500-8,000 cr |
 
 ## Rules in short
 - NSE EQ shares of ₹500–8,000 cr (₹500–2,500 cr first; ₹2,500–8,000 cr only when 20% of the account stays free afterwards) with a dividend of at least 0.5% of the price, at least ₹20 lakh traded a day, no circuit locks, no bonus/split nearby.
