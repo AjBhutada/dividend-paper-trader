@@ -166,5 +166,47 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "JSWENERGY",
+"company": "JSW Energy Limited",
+"t": "01-Jan-2027 16:07:34",
+"desc": "Record Date",
+"text": "Intimation of (i) occurrence of the Effective Date, and (ii) fixation of the Record Date for the allotment of shares, pursuant to the Scheme of Arrangement between GE Power India Limited ( Demerged Company  or  GEPIL ) and JSW Energy Limited ( Resulting Company  or  Company ) and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013",
+"file": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01012027160534_LettertoBSENSEEffectiveDateandRecordDate.pdf",
+"rd": null,
+"amt": null,
+"key": "01-Jan-2027 16:07:34|JSW Energy Limited|Record Date|https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01012027160534_LettertoBSENSEEffectiveDateandRecordDate.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "GVPIL",
+"company": "GE Power India Limited",
+"t": "01-Jan-2027 16:05:43",
+"desc": "Record Date",
+"text": "GE Power India Limited has informed the Exchange that 15-Jan-2027 is fixed as Record date for the purpose of determining the Eligible Shareholders of the Company to whom equity shares of JSW Energy Limited will be allotted in accordance with Clause 6 of Part II of the Scheme, based on the Share Entitlement Ratio.",
+"file": "https://nsearchives.nseindia.in/corporate/GEPIL_01012027160454_GEPILSE_disclsoureOccurrenceofEDandFixingRecord_signed.pdf",
+"rd": null,
+"amt": null,
+"key": "01-Jan-2027 16:05:43|GE Power India Limited|Record Date|https://nsearchives.nseindia.in/corporate/GEPIL_01012027160454_GEPILSE_disclsoureOccurrenceofEDandFixingRecord_signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "JSWENERGY",
+"company": "JSW Energy Limited",
+"t": "01-Jan-2027 16:04:53",
+"desc": "Record Date",
+"text": "JSW Energy Limited has informed the Exchange that Record date for the purpose of Intimation of (i) occurrence of the Effective Date &  and (ii) fixation of the Record Date for the all  is 15-Jan-2027.",
+"file": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01012027160222_LettertoBSENSEEffectiveDateandRecordDate.pdf",
+"rd": null,
+"amt": null,
+"key": "01-Jan-2027 16:04:53|JSW Energy Limited|Record Date|https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01012027160222_LettertoBSENSEEffectiveDateandRecordDate.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
