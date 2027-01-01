@@ -1,0 +1,1 @@
+ALERT The end-of-day run had not run for 2027-01-01 (GitHub skipped or delayed it); caught up now.

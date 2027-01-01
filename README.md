@@ -2,7 +2,7 @@
 
 **Dashboard: https://ajbhutada.github.io/dividend-paper-trader/**
 
-_Updated after the close on 01 Jan 2027. Paper money only: no real orders are placed._
+_Updated after the close on 02 Jan 2027. Paper money only: no real orders are placed._
 
 | | |
 |---|---|
@@ -10,9 +10,9 @@ _Updated after the close on 01 Jan 2027. Paper money only: no real orders are pl
 | Equity now | ₹5,00,000 (+0.0%) |
 | Closed trades | 0 |
 | Yearly rate so far | shown after 3 months |
-| Nifty Smallcap 250 since start | -0.2% |
+| Nifty Smallcap 250 since start | -0.1% |
 | Open positions | 0 using ₹0 of margin |
-| Per-share limit this quarter | ₹50,000 (2026Q4) |
+| Per-share limit this quarter | ₹50,000 (2027Q1) |
 | Backtest expectation | about +2.3% per trade on the position, about 60% winners |
 
 ![Equity](charts/equity.png)
@@ -30,9 +30,7 @@ _None yet._
 _None yet._
 
 ## Skipped dividends and why
-| Stock | Ex-date | Dividend % | Mcap (₹ cr) | Why skipped |
-|---|---|---|---|---|
-| IRCTC | 2027-01-01 | 1.34 | 35917 | market cap Rs 35,917 cr, outside 500-8,000 cr |
+_None yet._
 
 ## Rules in short
 - NSE EQ shares of ₹500–8,000 cr (₹500–2,500 cr first; ₹2,500–8,000 cr only when 20% of the account stays free afterwards) with a dividend of at least 0.5% of the price, at least ₹20 lakh traded a day, no circuit locks, no bonus/split nearby.
