@@ -138,5 +138,33 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": "JSWENERGY",
+"company": "JSW Energy Limited",
+"t": "01-Jan-2027 15:56:35",
+"desc": "General Updates",
+"text": "Intimation of (i) occurrence of the Effective Date, and (ii) fixation of the Record Date for the allotment of shares, pursuant to the Scheme of Arrangement between GE Power India Limited ( Demerged Company  or  GEPIL ) and JSW Energy Limited ( Resulting Company  or  Company ) and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013",
+"file": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01012027155617_LettertoBSENSEEffectiveDateandRecordDate.pdf",
+"rd": null,
+"amt": null,
+"key": "01-Jan-2027 15:56:35|JSW Energy Limited|General Updates|https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_01012027155617_LettertoBSENSEEffectiveDateandRecordDate.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
+},
+{
+"symbol": "GVPIL",
+"company": "GE Power India Limited",
+"t": "01-Jan-2027 15:44:50",
+"desc": "General Updates",
+"text": "GE Power India Limited has informed the Exchange about regarding occurrence of the Effective Date, fixing the Record Date of the scheme of arrangement and change in senior management.",
+"file": "https://nsearchives.nseindia.in/corporate/GEPIL_01012027154408_GEPILSE_disclsoureOccurrenceofEDandFixingRecord_signed.pdf",
+"rd": null,
+"amt": null,
+"key": "01-Jan-2027 15:44:50|GE Power India Limited|General Updates|https://nsearchives.nseindia.in/corporate/GEPIL_01012027154408_GEPILSE_disclsoureOccurrenceofEDandFixingRecord_signed.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
