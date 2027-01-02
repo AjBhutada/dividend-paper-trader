@@ -726,5 +726,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Achintya Securities Limited",
+"t": "02-Jan-2027 18:07:49",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/ACHINTYA2007_02012027180715_Intimation_of_Record_Date_sd.pdf",
+"rd": null,
+"amt": null,
+"key": "02-Jan-2027 18:07:49|Achintya Securities Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/ACHINTYA2007_02012027180715_Intimation_of_Record_Date_sd.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
