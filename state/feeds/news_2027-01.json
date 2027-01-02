@@ -684,5 +684,19 @@
 "amt_text": null,
 "rec": false,
 "rd_news": true
+},
+{
+"symbol": null,
+"company": "Trust Investment Advisors Private Limited",
+"t": "02-Jan-2027 12:03:45",
+"desc": "Record Date Updates",
+"text": "Record Date Updates",
+"file": "https://nsearchives.nseindia.in/content/debt/WDM/TIAPL_02012027120300_CP_Record_date.pdf",
+"rd": null,
+"amt": null,
+"key": "02-Jan-2027 12:03:45|Trust Investment Advisors Private Limited|Record Date Updates|https://nsearchives.nseindia.in/content/debt/WDM/TIAPL_02012027120300_CP_Record_date.pdf",
+"amt_text": null,
+"rec": false,
+"rd_news": true
 }
 ]
